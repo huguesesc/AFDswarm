@@ -1,0 +1,47 @@
+{
+  "P132515": {
+    "excluded_rows_by_sequential_reason": {
+      "not_goods_or_works": 28,
+      "outside_window": 14
+    },
+    "known_award_sum_usd": "28887351.18",
+    "multiple_member_awards": 6,
+    "n_awards_with_valid_usd": 13,
+    "names_withheld": 0,
+    "retained_awards": 13,
+    "retained_supplier_rows": 19,
+    "source_supplier_rows": 61,
+    "supplier_country_rows": {
+      "PE": 19
+    }
+  },
+  "P151439": {
+    "excluded_rows_by_sequential_reason": {
+      "not_goods_or_works": 39,
+      "outside_window": 21
+    },
+    "known_award_sum_usd": "260689709.84",
+    "multiple_member_awards": 3,
+    "n_awards_with_valid_usd": 6,
+    "names_withheld": 3,
+    "retained_awards": 6,
+    "retained_supplier_rows": 9,
+    "source_supplier_rows": 69,
+    "supplier_country_rows": {
+      "CH": 1,
+      "EC": 7,
+      "ES": 1
+    }
+  },
+  "P165300": {
+    "excluded_rows_by_sequential_reason": {},
+    "known_award_sum_usd": null,
+    "multiple_member_awards": 0,
+    "n_awards_with_valid_usd": 0,
+    "names_withheld": 0,
+    "retained_awards": 0,
+    "retained_supplier_rows": 0,
+    "source_supplier_rows": 0,
+    "supplier_country_rows": {}
+  }
+}
