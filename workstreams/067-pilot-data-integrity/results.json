@@ -1,0 +1,95 @@
+{
+  "054": {
+    "awards": 115,
+    "blank_award_fields": {},
+    "blank_members_by_field": {
+      "supplier_amount_usd": 0,
+      "supplier_country_code": 0,
+      "supplier_id": 92,
+      "supplier_name": 92
+    },
+    "borrower_counts": {
+      "KE": 21,
+      "SN": 94
+    },
+    "duplicate_visible_member_ids_within_award": 0,
+    "members": 121,
+    "nonpositive_awards": 0,
+    "usd_max": "166032965.07",
+    "usd_min": "0.16",
+    "usd_sum": "219538165.18"
+  },
+  "055": {
+    "awards": 19,
+    "blank_award_fields": {
+      "quality_flag": 19
+    },
+    "blank_members_by_field": {
+      "supplier_amount_usd": 0,
+      "supplier_country_code": 0,
+      "supplier_id": 3,
+      "supplier_name": 3
+    },
+    "borrower_counts": {
+      "EC": 6,
+      "PE": 13
+    },
+    "duplicate_visible_member_ids_within_award": 0,
+    "members": 28,
+    "nonpositive_awards": 0,
+    "usd_max": "251207832.33",
+    "usd_min": "409.66",
+    "usd_sum": "289577061.02"
+  },
+  "ecuador_sensitivities": {
+    "audited_award": {
+      "key_value_usd": "161964713.00",
+      "register_minus_key_usd": "89243119.33",
+      "share_percent": "94.47",
+      "six_award_total_usd": "171446590.51"
+    },
+    "audited_total_with_addenda": {
+      "key_value_usd": "165156662.00",
+      "register_minus_key_usd": "86051170.33",
+      "share_percent": "94.57",
+      "six_award_total_usd": "174638539.51"
+    },
+    "register": {
+      "key_value_usd": "251207832.33",
+      "register_minus_key_usd": "0.00",
+      "share_percent": "96.36",
+      "six_award_total_usd": "260689709.84"
+    }
+  },
+  "kenya": {
+    "1607183": {
+      "difference_usd": "0.01",
+      "member_spread_usd": "7271.04",
+      "observed_percent": [
+        "33.00",
+        "33.00",
+        "34.00"
+      ],
+      "step_usd": "727103.84",
+      "sum_usd": "727103.85"
+    },
+    "1659071": {
+      "difference_usd": "345779.56",
+      "member_spread_usd": "0.00",
+      "observed_percent": [
+        "25.00",
+        "25.00",
+        "25.00",
+        "25.00"
+      ],
+      "step_usd": "2411269.36",
+      "sum_usd": "2757048.92"
+    }
+  },
+  "segment_joins": 134,
+  "separate_mozambique": {
+    "allocated_usd": "53154295.33",
+    "allocations": 28,
+    "contracts": 27
+  }
+}
