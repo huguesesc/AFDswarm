@@ -1,0 +1,218 @@
+{
+  "access_date": "2026-12-22",
+  "scope": "Public provenance metadata. The README supplies dated study-level assessments and section locators. Publicly accessible does not imply a licence to redistribute the article, a database or microdata.",
+  "screen": "All seven OpenAlex DOI records returned is_retracted=false on access date. This checks the index, not undisclosed editorial actions. Crossref metadata was separately obtained for six; Upward et al. was rate-limited (HTTP 429), and its DOI, authors and year were checked against the journal. Numerical statements are drawn from the identified primary sources, not OpenAlex.",
+  "archives": "SHA-256 is for original downloaded bytes of the indicated response; null denotes no original byte snapshot. Four ScienceDirect server responses refused direct download (HTTP 403); their indexed publisher pages were consulted. No publisher PDF or commercial dataset is committed.",
+  "records": [
+    {
+      "id": "HIY01",
+      "doi": "10.1016/S0022-1996(00)00093-3",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0022199600000933",
+      "private_source_archive": {
+        "http": 403,
+        "bytes": null,
+        "sha256": null,
+        "format": null
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1016%2FS0022-1996(00)00093-3",
+        "http": 200,
+        "sha256": "bbf323a27af30535dda5063396bdd12d1f68a878466bfe4b158a75ef89e66b93"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/S0022-1996(00)00093-3",
+        "is_retracted": false,
+        "sha256": "cd14f4b6f827ec950a4f23bb3c516b19001bc1aeca5f9e7decff44500c8c3f16"
+      }
+    },
+    {
+      "id": "JN12",
+      "doi": "10.1016/j.jinteco.2011.10.003",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S002219961100122X",
+      "private_source_archive": {
+        "http": 403,
+        "bytes": null,
+        "sha256": null,
+        "format": null
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1016%2Fj.jinteco.2011.10.003",
+        "http": 200,
+        "sha256": "34814c8a13371ea499f23c691a223111e47bed1c8466e8ad28935ce59824dfe9"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.jinteco.2011.10.003",
+        "is_retracted": false,
+        "sha256": "c4da22a57555a73fbcd24cf87b14dd004030822e7734bbef015398cb98e3bcb6"
+      }
+    },
+    {
+      "id": "KWW14",
+      "doi": "10.1257/aer.104.2.459",
+      "primary_url": "https://usitc.gov/research_and_analysis/documents/AER_KWW3-17-2013.pdf",
+      "private_source_archive": {
+        "http": 200,
+        "bytes": 935582,
+        "sha256": "5943859d741a4ff44b62af638d84e37d25bb83bf0714d6a6db880e0b3e6b2b14",
+        "format": "application/pdf"
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1257%2Faer.104.2.459",
+        "http": 200,
+        "sha256": "9a823e02cf917abbc8d1ed688bf295710485d299985ec3502930b84b582d84c2"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1257/aer.104.2.459",
+        "is_retracted": false,
+        "sha256": "e96a425966744efe7b1abf08c72b0e5a90c17d9609001da6eed4f72e189d3fa9"
+      }
+    },
+    {
+      "id": "KWW12",
+      "doi": "10.1016/j.jdeveco.2011.12.004",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0304387811001192",
+      "private_source_archive": {
+        "http": 403,
+        "bytes": null,
+        "sha256": null,
+        "format": null
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1016%2Fj.jdeveco.2011.12.004",
+        "http": 200,
+        "sha256": "25c0ba441bf5b0145bafe2e988a82da4f52b0eccdabf015a24be6670a122fda4"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.jdeveco.2011.12.004",
+        "is_retracted": false,
+        "sha256": "590dfd649fe7365c52b220512b0116d935796d5228cc6aaaee09f7c4b4f7b8e0"
+      }
+    },
+    {
+      "id": "UWZ13",
+      "doi": "10.1016/j.jce.2012.07.004",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0147596712000613",
+      "private_source_archive": {
+        "http": 403,
+        "bytes": null,
+        "sha256": null,
+        "format": null
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1016%2Fj.jce.2012.07.004",
+        "http": 429,
+        "sha256": null
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.jce.2012.07.004",
+        "is_retracted": false,
+        "sha256": "2d04b0e7892a1f52192169a1eaeb70ead3338da68ca54308fdf0b2bc893aaa96"
+      }
+    },
+    {
+      "id": "T14",
+      "doi": "10.1257/jep.28.2.99",
+      "primary_url": "https://www.aeaweb.org/articles?id=10.1257/jep.28.2.99",
+      "private_source_archive": {
+        "http": 200,
+        "bytes": 30789,
+        "sha256": "cb495ee9c863fb981d3fc8495b64dd9af56b3f7649910af2b388826cceb0debe",
+        "format": "text/html; charset=UTF-8"
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1257%2Fjep.28.2.99",
+        "http": 200,
+        "sha256": "e5db251a404321061fc12d1f91b9d284df5040bbcc15deff9e717a58c1c66bf9"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1257/jep.28.2.99",
+        "is_retracted": false,
+        "sha256": "3a3fc6e0583265eef1284e9ac8b4f4174e68444c1e2ac978e3946a6f1a0f6c41"
+      }
+    },
+    {
+      "id": "BM19",
+      "doi": "10.1596/1813-9450-8804",
+      "primary_url": "https://documents1.worldbank.org/curated/en/639481554384583291/pdf/Measuring-What-Matters-in-Global-Value-Chains-and-Value-Added-Trade.pdf",
+      "private_source_archive": {
+        "http": 200,
+        "bytes": 815708,
+        "sha256": "7487f16f18c483bcd836d75790baf587a93421aa7dd88f04ef7aed570b393591",
+        "format": "application/pdf;charset=utf-8"
+      },
+      "crossref_record": {
+        "endpoint": "https://api.crossref.org/works/10.1596%2F1813-9450-8804",
+        "http": 200,
+        "sha256": "9c08cee7c37c5cb73e3ad81de761f26cff747d358a1a3c112bce1074447927ab"
+      },
+      "openalex_record": {
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1596/1813-9450-8804",
+        "is_retracted": false,
+        "sha256": "3fb2cc90b0773d92b53698d8670a86b8c9af4166adff237b0be088997efd831a"
+      }
+    }
+  ],
+  "indexed_page_copies_note": "Separate dated private capture of the beginning of each indexed primary page (text extracts, not full pages); raw URL and SHA-256 below. Content reviewed for the note also included subsequent sections. Capturing these extracts does not establish online redistribution rights.",
+  "indexed_page_copies": [
+    {
+      "id": "HIY01",
+      "bytes": 1238,
+      "sha256": "98ee83003d4710ba6d2ea148fa9958f9ff998b272029eee1f775b2092bf6411c",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022199600000933"
+    },
+    {
+      "id": "JN12",
+      "bytes": 1264,
+      "sha256": "31b918985b41566175077c46cb859e9f237fecb4196d3b121baa971933fb1307",
+      "url": "https://www.sciencedirect.com/science/article/pii/S002219961100122X"
+    },
+    {
+      "id": "KWW14",
+      "bytes": 1206,
+      "sha256": "ba0d4431c629c11c4510f06b82f49e3e13084e5a32d24f6cfa175048b17ea5bf",
+      "url": "https://usitc.gov/research_and_analysis/documents/AER_KWW3-17-2013.pdf"
+    },
+    {
+      "id": "KWW12",
+      "bytes": 1252,
+      "sha256": "60d1331aab5aa0276aa5eb7ef173d9fd72281a78d9e0a0f2a5f7a423a108766d",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304387811001192"
+    },
+    {
+      "id": "UWZ13",
+      "bytes": 1260,
+      "sha256": "2031e5f9ceef918058fe2d20b06e2d073423f29e6237fdc0f8e00148320288c3",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0147596712000613"
+    },
+    {
+      "id": "T14",
+      "bytes": 1298,
+      "sha256": "edf630e22e4872da0406e46dcb7aff04cc0d080c3a1efe7c844e47748e6d2fbc",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/jep.28.2.99"
+    },
+    {
+      "id": "BM19",
+      "bytes": 1204,
+      "sha256": "f62f688bcd76117cf0a79f01c054f232021d95fe29110fb0346cc3259e359cb3",
+      "url": "https://documents1.worldbank.org/curated/en/639481554384583291/pdf/Measuring-What-Matters-in-Global-Value-Chains-and-Value-Added-Trade.pdf"
+    },
+    {
+      "id": "KWW14-replication",
+      "bytes": 1376,
+      "sha256": "22986acb05f1f2e87186fba04e0346fd13fe66b73802abc2adba981bc6ae990a",
+      "url": "https://gtap.agecon.purdue.edu/resources/res_display.asp?RecordID=4037"
+    },
+    {
+      "id": "T14-article",
+      "bytes": 1212,
+      "sha256": "a663c6f898e07310b172b28882d64f738887b7be65c930ed67dd1cbc034cf9b6",
+      "url": "https://scholar.harvard.edu/files/jorgenson/files/timmer_paper_slicing_et_al_jep.pdf"
+    },
+    {
+      "id": "BM19-guide",
+      "bytes": 1216,
+      "sha256": "4035804030deb235220593d33ece26468917cabe19f1ef8f2ca629c6a9b817c4",
+      "url": "https://thedocs.worldbank.org/en/doc/834031570559525797-0050022019/related/WDR20202chapter12readme.pdf"
+    }
+  ]
+}
