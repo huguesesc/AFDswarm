@@ -1,0 +1,69 @@
+{
+  "negative_control_rows": 0,
+  "projects": {
+    "P120014": {
+      "award_total_usd": "32961080.62",
+      "flow": {
+        "contracts_multiple_rows": 1,
+        "missing_supplier_country_rows": 0,
+        "named_organization_rows": 7,
+        "outside_window_rows": 1,
+        "retained_contracts": 9,
+        "retained_supplier_rows": 12,
+        "source_rows": 13
+      },
+      "source_as_of": [
+        "21-Dec-2026"
+      ]
+    },
+    "P145559": {
+      "award_total_usd": "4544055.17",
+      "flow": {
+        "contracts_multiple_rows": 1,
+        "missing_supplier_country_rows": 0,
+        "named_organization_rows": 7,
+        "outside_window_rows": 38,
+        "retained_contracts": 12,
+        "retained_supplier_rows": 14,
+        "source_rows": 52
+      },
+      "source_as_of": [
+        "21-Dec-2026"
+      ]
+    },
+    "P156186": {
+      "award_total_usd": "182033029.39",
+      "flow": {
+        "contracts_multiple_rows": 1,
+        "missing_supplier_country_rows": 0,
+        "named_organization_rows": 15,
+        "outside_window_rows": 65,
+        "retained_contracts": 94,
+        "retained_supplier_rows": 95,
+        "source_rows": 160
+      },
+      "source_as_of": [
+        "21-Dec-2026"
+      ]
+    }
+  },
+  "retrieved_utc_date": "2026-12-22",
+  "sources": {
+    "P000000": {
+      "sha256": "9c941a105f9d3a90fd44e079c1a430257ed4dd14bdc95d73646599e6d3c9f1c1",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P000000%27&top=1000&type=json"
+    },
+    "P120014": {
+      "sha256": "7bcd1e469035646db8e08f9f25b0f1e79e729b9ac7f9c958497f5152e484282c",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P120014%27&top=1000&type=json"
+    },
+    "P145559": {
+      "sha256": "963858f78e2a7e32022976275e1a1293543e28b641f94b524a3e7443a558d07b",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P145559%27&top=1000&type=json"
+    },
+    "P156186": {
+      "sha256": "dcc2bae29eb3dcb0584eb30131026665816c958994aed1cc2dc8d94d83083866",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P156186%27&top=1000&type=json"
+    }
+  }
+}

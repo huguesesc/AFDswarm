@@ -1,0 +1,24 @@
+{
+  "P132515": {
+    "as_of_dates": [
+      "21-Dec-2026"
+    ],
+    "bytes": 66816,
+    "sha256": "736f6f7a05080206b1f5aefecca572d43d18e755ce46a0f0b6b88403263e7011",
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P132515%27&top=1000&type=json"
+  },
+  "P151439": {
+    "as_of_dates": [
+      "21-Dec-2026"
+    ],
+    "bytes": 72230,
+    "sha256": "0b9973fd7a85acd68b8a760e80921acb7be39124c31dd30f00419c0a2b7a93c5",
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P151439%27&top=1000&type=json"
+  },
+  "P165300": {
+    "as_of_dates": [],
+    "bytes": 33,
+    "sha256": "9c941a105f9d3a90fd44e079c1a430257ed4dd14bdc95d73646599e6d3c9f1c1",
+    "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P165300%27&top=1000&type=json"
+  }
+}
