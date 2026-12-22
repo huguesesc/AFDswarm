@@ -1,0 +1,38 @@
+{
+  "country": "COL",
+  "domestic_denominator": "one unit of domestic final demand at industry output prices",
+  "published_multiplier_identity_residual": {
+    "domestic": 0.36962719,
+    "total": 5e-08
+  },
+  "results": {
+    "052": {
+      "direct": 0.32754817,
+      "domestic_chain_including_direct": 0.58155268,
+      "upstream_increment": 0.25400451
+    },
+    "067": {
+      "direct": 0.41323054,
+      "domestic_chain_including_direct": 0.78103123,
+      "upstream_increment": 0.36780069
+    },
+    "068": {
+      "direct": 0.34786381,
+      "domestic_chain_including_direct": 0.77197634,
+      "upstream_increment": 0.42411253
+    },
+    "069": {
+      "direct": 0.3808761,
+      "domestic_chain_including_direct": 0.75764057,
+      "upstream_increment": 0.37676447
+    },
+    "F_output_weighted": {
+      "direct": 0.38350635,
+      "domestic_chain_including_direct": 0.77247565,
+      "upstream_increment": 0.3889693
+    }
+  },
+  "source_sha256": "a6606f072bd850b934d78fb62dbbb7fbdf4802393d889ea23f3b8baee542177d",
+  "split_max_gap_billion_COP": 8.14956e-05,
+  "year": 2019
+}
