@@ -1,0 +1,48 @@
+{
+  "10804": {
+    "title": "CDD - CIFRE INEGALITES, INFRASTRUCTURES ET CHAINES DE VALEUR INTERNATIONALES F/H",
+    "posted": "2026-11-13T00:00:00",
+    "valid": "2027-01-14T00:00:00",
+    "opening_value": "31 janvier 2027",
+    "feb_line": true,
+    "faq_residue": true,
+    "lag_6_12": true,
+    "10_incl": true,
+    "12_15_excl": false,
+    "dossier_digest": "593ed64954a8d7d70366873a1128e9becd5e54ebdd0f7b40b16a5ba4e61cea96",
+    "raw_sha256": "dd95eb59dca75115bce3cfed6bd85dfa2178cf2bff9df5d599ed87f0c9c42ace",
+    "text_sha256": "ed42b0b740b554e04dc8d93e87c511a7e791bf407574fbd69e9af671c94372f2",
+    "source_url": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10804?c=afd&lang=fr-FR"
+  },
+  "10806": {
+    "title": "CDD - CIFRE MIGRATIONS CLIMATIQUES ET ENVIRONNEMENTALES  F/H",
+    "posted": "2026-11-13T00:00:00",
+    "valid": "2027-01-14T00:00:00",
+    "opening_value": null,
+    "feb_line": true,
+    "faq_residue": true,
+    "lag_6_12": false,
+    "10_incl": false,
+    "12_15_excl": true,
+    "dossier_digest": null,
+    "raw_sha256": "523d26f8edd5465d57d461b26de43d65c93de9587a8da8a3fe1a65e3973223de",
+    "text_sha256": "eab11b1aea1c8e0a771d5856cde11c56800ef32b7d7c5507a6e43948e5df6baf",
+    "source_url": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10806?c=afd&lang=fr-FR"
+  },
+  "10823": {
+    "title": "CDD CIFRE DIVERSIFICATION PRODUCTIVE DANS LES CHAINES DE VALEUR BAS -CARBONE F/H",
+    "posted": "2026-11-25T00:00:00",
+    "valid": "2027-01-20T23:59:59",
+    "opening_value": "XXX",
+    "feb_line": true,
+    "faq_residue": true,
+    "lag_6_12": true,
+    "10_incl": true,
+    "12_15_excl": false,
+    "dossier_digest": "593ed64954a8d7d70366873a1128e9becd5e54ebdd0f7b40b16a5ba4e61cea96",
+    "raw_sha256": "e8a91912808cb1aa5c239ee5fa55ed6d8c8d3dae784b652bd788f7a2b0a0db43",
+    "text_sha256": "91f7f3da7b065b79db5497376e25b18b88ea3b0a621a7cd17a29fb2f02a7932c",
+    "source_url": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10823?c=afd&lang=fr-FR"
+  },
+  "captured_at_utc": "2026-12-22T01:22:36Z"
+}
