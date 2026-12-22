@@ -1,0 +1,212 @@
+{
+  "054": {
+    "input_sha256_awards_members": [
+      "e9810a7ec9cd2c694d7ca5be1f2a105ac68b59455018cc8f03f853c344d6625d",
+      "5c879e56865f129152463c7c7690ac39db4c70d889d79476b7f6ddb0927abad9"
+    ],
+    "awards": 115,
+    "rows": 121,
+    "multi_awards": 3,
+    "multi_members": 9,
+    "value_usd": "219538165.18",
+    "multi_value_usd": "4493386.11",
+    "multi_value_pct": "2.05",
+    "naive_total_usd": "230272752.98",
+    "naive_overcount_usd": "10734587.80",
+    "repeated_nonblank_ids_within_award": 0,
+    "unknown_member_ids": 92,
+    "unknown_multi_member_ids": 6,
+    "groups": [
+      {
+        "project": "P120014",
+        "contract": "1659071",
+        "rows": 4,
+        "award_usd": "2757048.92",
+        "reported_min_usd": "689262.23",
+        "reported_max_usd": "689262.23",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "KE": 3,
+          "NG": 1
+        },
+        "ids_withheld": 3
+      },
+      {
+        "project": "P145559",
+        "contract": "1607183",
+        "rows": 3,
+        "award_usd": "727103.85",
+        "reported_min_usd": "239944.27",
+        "reported_max_usd": "247215.31",
+        "spread_usd": "7271.04",
+        "equality": "unequal",
+        "countries": {
+          "KE": 3
+        },
+        "ids_withheld": 1
+      },
+      {
+        "project": "P156186",
+        "contract": "1603977",
+        "rows": 2,
+        "award_usd": "1009233.34",
+        "reported_min_usd": "504616.67",
+        "reported_max_usd": "504616.67",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "FR": 1,
+          "SN": 1
+        },
+        "ids_withheld": 2
+      }
+    ]
+  },
+  "055": {
+    "input_sha256_awards_members": [
+      "94bf2e9f5ab8a5f83d67781a4b1f7b1725ff47f39a3523bdf9e1905711ded93f",
+      "0297a5a1167ba54d713edbff5df4b4b54ea36b37b50285659e96b1eef25c37e1"
+    ],
+    "awards": 19,
+    "rows": 28,
+    "multi_awards": 9,
+    "multi_members": 18,
+    "value_usd": "289577061.02",
+    "multi_value_usd": "34035834.44",
+    "multi_value_pct": "11.75",
+    "naive_total_usd": "323612895.46",
+    "naive_overcount_usd": "34035834.44",
+    "repeated_nonblank_ids_within_award": 0,
+    "unknown_member_ids": 3,
+    "unknown_multi_member_ids": 2,
+    "groups": [
+      {
+        "project": "P132515",
+        "contract": "1617538",
+        "rows": 2,
+        "award_usd": "7654836.44",
+        "reported_min_usd": "3827418.22",
+        "reported_max_usd": "3827418.22",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P132515",
+        "contract": "1624422",
+        "rows": 2,
+        "award_usd": "705597.70",
+        "reported_min_usd": "352798.85",
+        "reported_max_usd": "352798.85",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P132515",
+        "contract": "1624425",
+        "rows": 2,
+        "award_usd": "925330.82",
+        "reported_min_usd": "462665.41",
+        "reported_max_usd": "462665.41",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P132515",
+        "contract": "1628847",
+        "rows": 2,
+        "award_usd": "1091558.50",
+        "reported_min_usd": "545779.25",
+        "reported_max_usd": "545779.25",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P132515",
+        "contract": "1637207",
+        "rows": 2,
+        "award_usd": "5735014.86",
+        "reported_min_usd": "2867507.43",
+        "reported_max_usd": "2867507.43",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P132515",
+        "contract": "1704719",
+        "rows": 2,
+        "award_usd": "10734667.84",
+        "reported_min_usd": "5367333.92",
+        "reported_max_usd": "5367333.92",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "PE": 2
+        },
+        "ids_withheld": 0
+      },
+      {
+        "project": "P151439",
+        "contract": "1606426",
+        "rows": 2,
+        "award_usd": "1510949.32",
+        "reported_min_usd": "755474.66",
+        "reported_max_usd": "755474.66",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "EC": 2
+        },
+        "ids_withheld": 1
+      },
+      {
+        "project": "P151439",
+        "contract": "1681458",
+        "rows": 2,
+        "award_usd": "1592020.92",
+        "reported_min_usd": "796010.46",
+        "reported_max_usd": "796010.46",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "EC": 2
+        },
+        "ids_withheld": 1
+      },
+      {
+        "project": "P151439",
+        "contract": "1681809",
+        "rows": 2,
+        "award_usd": "4085858.04",
+        "reported_min_usd": "2042929.02",
+        "reported_max_usd": "2042929.02",
+        "spread_usd": "0.00",
+        "equality": "exact",
+        "countries": {
+          "EC": 2
+        },
+        "ids_withheld": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "KE": {
+    "query_rows": 50,
+    "sole_country_rows": 15,
+    "projects": 15,
+    "missing_sector": 0,
+    "energy": [
+      "FR-3-CKE1127",
+      "FR-3-CKE1139"
+    ],
+    "transport": [
+      "FR-3-CKE1117"
+    ],
+    "receipts": [
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27KE%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=0",
+        "sha256": "ecf331b69e3c703f44fb0346373a9013eb65a1c60aa149b8d7a2afe6317e0da1",
+        "bytes": 17050
+      }
+    ]
+  },
+  "SN": {
+    "query_rows": 262,
+    "sole_country_rows": 90,
+    "projects": 90,
+    "missing_sector": 0,
+    "energy": [
+      "FR-3-CSN1620",
+      "FR-3-CSN1663",
+      "FR-3-CSN1694"
+    ],
+    "transport": [
+      "FR-3-CSN1486",
+      "FR-3-CSN1552"
+    ],
+    "receipts": [
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27SN%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=0",
+        "sha256": "fc7dc7bcbbd559b99918c5506da4372075c3b59ebe980bca951c9d375dcb7846",
+        "bytes": 31068
+      },
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27SN%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=100",
+        "sha256": "ffaa5a494a97589a8ba71f3dc3e783f7eb040f0e71a2ec05d8dc04727d3b35a9",
+        "bytes": 33122
+      },
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27SN%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=200",
+        "sha256": "a9f259ccb32597d960815315c2df1ce3ee94307406a832dfca1bec24a3362623",
+        "bytes": 21164
+      }
+    ]
+  },
+  "MA": {
+    "query_rows": 132,
+    "sole_country_rows": 56,
+    "projects": 56,
+    "missing_sector": 0,
+    "energy": [
+      "FR-3-CMA1356",
+      "FR-3-CMA1358"
+    ],
+    "transport": [
+      "FR-3-CMA1213",
+      "FR-3-CMA1232",
+      "FR-3-CMA1254",
+      "FR-3-CMA1274",
+      "FR-3-CMA1277",
+      "FR-3-CMA1297",
+      "FR-3-CMA1365",
+      "FR-3-CMA1371"
+    ],
+    "receipts": [
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27MA%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=0",
+        "sha256": "afdc64ba78fe0e39e995a13fe06a35ae536c0e6ae6ef1b22ce000c6796292a92",
+        "bytes": 30469
+      },
+      {
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=recipient_country_code%3D%27MA%27&select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Csector_narrative&order_by=iati_identifier&limit=100&offset=100",
+        "sha256": "e2ebd7f3e7b614d60db396aa7b8da45d929b49d69bb3f85f821faa000cdc019f",
+        "bytes": 11154
+      }
+    ]
+  }
+}
