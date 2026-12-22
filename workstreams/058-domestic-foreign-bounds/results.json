@@ -1,0 +1,331 @@
+{
+  "Africa": {
+    "ALL": {
+      "award_cents": 21953816518,
+      "award_cents_by_class": {
+        "all_dom": 17599892815,
+        "all_for": 3977295477,
+        "mixed": 376628226,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 99,
+        "all_for": 14,
+        "mixed": 2,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "80.1678",
+        "81.8834"
+      ],
+      "foreign_member_bounds_pct": [
+        "18.1166",
+        "19.8322"
+      ],
+      "n_awards": 115,
+      "n_members": 121,
+      "row_cents": {
+        "dom": 17857133151,
+        "for": 4096683367,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "81.3395",
+        "for": "18.6605",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P120014": {
+      "award_cents": 3296108062,
+      "award_cents_by_class": {
+        "all_dom": 208893531,
+        "all_for": 2811509639,
+        "mixed": 275704892,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 1,
+        "all_for": 7,
+        "mixed": 1,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "6.3376",
+        "14.7021"
+      ],
+      "foreign_member_bounds_pct": [
+        "85.2979",
+        "93.6624"
+      ],
+      "n_awards": 9,
+      "n_members": 12,
+      "row_cents": {
+        "dom": 415672200,
+        "for": 2880435862,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "12.6110",
+        "for": "87.3890",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P145559": {
+      "award_cents": 454405517,
+      "award_cents_by_class": {
+        "all_dom": 357324572,
+        "all_for": 97080945,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 10,
+        "all_for": 2,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "78.6356",
+        "78.6356"
+      ],
+      "foreign_member_bounds_pct": [
+        "21.3644",
+        "21.3644"
+      ],
+      "n_awards": 12,
+      "n_members": 14,
+      "row_cents": {
+        "dom": 357324572,
+        "for": 97080945,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "78.6356",
+        "for": "21.3644",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P156186": {
+      "award_cents": 18203302939,
+      "award_cents_by_class": {
+        "all_dom": 17033674712,
+        "all_for": 1068704893,
+        "mixed": 100923334,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 88,
+        "all_for": 5,
+        "mixed": 1,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "93.5746",
+        "94.1291"
+      ],
+      "foreign_member_bounds_pct": [
+        "5.8709",
+        "6.4254"
+      ],
+      "n_awards": 94,
+      "n_members": 95,
+      "row_cents": {
+        "dom": 17084136379,
+        "for": 1119166560,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "93.8518",
+        "for": "6.1482",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    }
+  },
+  "Latin America": {
+    "ALL": {
+      "award_cents": 28957706102,
+      "award_cents_by_class": {
+        "all_dom": 3836881903,
+        "all_for": 25120824199,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 17,
+        "all_for": 2,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "13.2500",
+        "13.2500"
+      ],
+      "foreign_member_bounds_pct": [
+        "86.7500",
+        "86.7500"
+      ],
+      "n_awards": 19,
+      "n_members": 28,
+      "row_cents": {
+        "dom": 3836881903,
+        "for": 25120824199,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "13.2500",
+        "for": "86.7500",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P132515": {
+      "award_cents": 2888735118,
+      "award_cents_by_class": {
+        "all_dom": 2888735118,
+        "all_for": 0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 13,
+        "all_for": 0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "100.0000",
+        "100.0000"
+      ],
+      "foreign_member_bounds_pct": [
+        "0.0000",
+        "0.0000"
+      ],
+      "n_awards": 13,
+      "n_members": 19,
+      "row_cents": {
+        "dom": 2888735118,
+        "for": 0,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "100.0000",
+        "for": "0.0000",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P151439": {
+      "award_cents": 26068970984,
+      "award_cents_by_class": {
+        "all_dom": 948146785,
+        "all_for": 25120824199,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 4,
+        "all_for": 2,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        "3.6371",
+        "3.6371"
+      ],
+      "foreign_member_bounds_pct": [
+        "96.3629",
+        "96.3629"
+      ],
+      "n_awards": 6,
+      "n_members": 9,
+      "row_cents": {
+        "dom": 948146785,
+        "for": 25120824199,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": "3.6371",
+        "for": "96.3629",
+        "missing": "0.0000"
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        "0.0000",
+        "100.0000"
+      ]
+    },
+    "P165300": {
+      "award_cents": 0,
+      "award_cents_by_class": {
+        "all_dom": 0,
+        "all_for": 0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "award_counts": {
+        "all_dom": 0,
+        "all_for": 0,
+        "mixed": 0,
+        "unknown": 0
+      },
+      "domestic_member_bounds_pct": [
+        null,
+        null
+      ],
+      "foreign_member_bounds_pct": [
+        null,
+        null
+      ],
+      "n_awards": 0,
+      "n_members": 0,
+      "row_cents": {
+        "dom": 0,
+        "for": 0,
+        "missing": 0
+      },
+      "row_pct": {
+        "dom": null,
+        "for": null,
+        "missing": null
+      },
+      "ultimate_owner_domestic_bounds_pct": [
+        null,
+        null
+      ]
+    }
+  },
+  "documentary_review": {
+    "adjudications": {
+      "BRANCH_HISTORICAL_ONLY": 1,
+      "CONCESSION_SPV_CORROBORATED": 1,
+      "GROUP_AFFILIATION_AT_AWARD": 1,
+      "GROUP_OTHER_DATE": 1,
+      "MASKED_UNRESOLVED": 3,
+      "UNRESOLVED_CONTROL": 1
+    },
+    "awards_checked": 4,
+    "members_checked": 8,
+    "ultimate_owner_unknown": 8
+  }
+}
