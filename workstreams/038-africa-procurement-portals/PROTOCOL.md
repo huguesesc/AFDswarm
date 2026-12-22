@@ -1,0 +1,6 @@
+# Workstream 038: published procurement award visibility
+Pre-audit protocol, 22 December 2026. This is a purposive portal test, not a cross-country procurement survey.
+
+Sample fixed before inspecting records: South Africa (National Treasury), Kenya (PPRA), Uganda (PPDA). Compare three national reporting environments relevant to roads/energy, without selecting countries or replacing portals on the basis of observed record completeness. No agency-level portal will be called a national source.
+
+For each: identify publisher, public access, reuse terms, API/download, declared reporting window versus observed date, and fields for award ID, date, successful bidder, contract value, and subcontracting. Inspect one road/energy award where available; otherwise inspect an explicitly non-sector award or report the exact access obstacle. Distinguish examples, schema support, mandatory reporting, and national coverage. Distinguish publication, tender, award, contract and payment dates. Do not infer subcontracting, domestic value added, AFD finance or beneficial ownership from prime supplier identity. No accounts, contact, private records, bulk redistribution or circumvention; link to public records and record field presence only. This complements, not replaces, further-country sampling or case selection.
