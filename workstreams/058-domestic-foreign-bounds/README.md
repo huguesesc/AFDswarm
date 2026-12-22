@@ -1,0 +1,34 @@
+# 058 | Where the register locates suppliers, and what it cannot identify
+
+**Preliminary, selected World Bank comparator projects, not AFD's portfolio.** On the register's own USD allocations, domestic-coded rows account for **$178,571,331.51 of $219,538,165.18 (81.34%)** in the Kenya/Senegal sample and **$38,368,819.03 of $289,577,061.02 (13.25%)** in the Andean sample. Foreign-coded rows account for **$40,966,833.67** and **$251,208,241.99**, respectively; no retained row lacks a country code. These are the Bank's *reported supplier countries*, not legal certificates of incorporation, beneficial owners, production origin or local income. The two pilots have different project and contract-category inclusion criteria; the difference between percentages is **not a regional effect**.
+
+## Recording-unit results
+
+Each denominator reconstructs distinct awards **once**, from nonnegative reported supplier allocations checked to the cent. Where multiple members are listed, the row-country percentage uses the Bank's allocations, not purported contract shares. The last column instead allows *any* allocation across listed rows. Its lower bound is the all-domestic award value divided by total value; upper is one minus the all-foreign award fraction. An unknown row makes a whole award uncertain. These are sharp conditional bounds given exhaustive listed units and no restrictions on the mixed-unit allocations; they cease to describe actual firms if a single listed consortium conceals other participants. They are not confidence intervals. The complementary foreign interval and all counts and dollar amounts are in [results.json](results.json), with dollar amounts stored as integer cents.
+
+|Project or pilot|Awards/rows|Register USD|Domestic % of row dollars|Foreign %|Award counts: domestic only/foreign only/mixed/unknown|Domestic %, arbitrary splits among listed units|
+|---|---:|---:|---:|---:|---:|---:|
+|P120014|9/12|32,961,080.62|12.61|87.39|1/7/1/0|6.34–14.70|
+|P145559|12/14|4,544,055.17|78.64|21.36|10/2/0/0|78.64–78.64|
+|P156186|94/95|182,033,029.39|93.85|6.15|88/5/1/0|93.57–94.13|
+|Africa pilot|115/121|219,538,165.18|81.34|18.66|99/14/2/0|80.17–81.88|
+|P132515|13/19|28,887,351.18|100.00|0.00|13/0/0/0|100.00–100.00|
+|P151439|6/9|260,689,709.84|3.64|96.36|4/2/0/0|3.64–3.64|
+|P165300|0/0|not observed|—|—|0/0/0/0|—|
+|Latin America pilot|19/28|289,577,061.02|13.25|86.75|17/2/0/0|13.25–13.25|
+
+P120014 is Kenya electricity, P145559 Kenya coastal water, P156186 Senegal Dakar BRT. P132515 is Peru rural transport, P151439 Ecuador wastewater, P165300 the selected Colombian metro project. The latter returned zero eligible records, **not** a zero-cost investment or 0% domestic. The Senegal concession dominates the Africa denominator. In Latin America all nine multi-row awards have the same reported country across members; thus relaxing within-award shares changes nothing at this level. The Kenya/Senegal sample has two mixed awards worth $3,766,282.26. In particular, [059](../059-joint-ventures/README.md) shows that not all database splits are exactly equal and that the source does not document commercial shares.
+
+## Ownership is a different estimand
+
+The [057 documentary sample](../057-affiliation-evidence/README.md) links uniquely on project, contract and member ordinal: four purposively selected awards, eight member rows. The exact amounts and country codes replay. All eight have **unknown ultimate ownership at signature**; the other rows were not assessed by 057. These two missingness states are deliberately not collapsed into a domestic category. No documented commercial payment split or look-through distribution to ultimate owners is available. For the counterfactual allocation of positive register award dollars to domestic versus foreign ultimate owners, the evidence therefore gives only the uninformative domestic **0–100%** interval in each nonempty sample/project (foreign likewise). For **paid amounts/income**, even the underlying dollar total is unknown; this study does not bound the share of cash or wages that stayed locally.
+
+- Dakar: the Bank records one Senegal row for a consortium. The concession SPV has documented French/Senegalese corporate shareholders (70/30). This is equity in the concession vehicle, not the share of the contract/operating surplus going to each shareholder; do not split the register amount 70/30.
+- Ecuador: contemporaneous Spanish group affiliation is corroborated for ACCIONA Agua, not ultimate beneficial ownership at signing or dollar distribution. [060](../060-subcontracting/README.md) matches Los Merinos, EC-EMAPAG-CW-RFB-007, on the borrower reference, signing date and subject. Register: **$251,207,832.33**; EMAPAG FY2024 audit: **$161,964,713 awarded, $165,156,662 with listed amendments**. Holding the prespecified register denominator fixed makes the decomposition reproducible, not a validation of the original signed price. Do not mix source bases; Ecuador and regional figures are highly sensitive to this single record.
+- Peru's branch evidence is historical; another firm's grouping is observed on a different date. Three masked Kenyan members were not reidentified; a named Kenya member had unresolved control. The separate [Mozambique check](../065-mozambique-origin/README.md) illustrates affiliation-country divergence on its own sample and is not pooled with these two.
+
+For narrower corporate attribution, establish at minimum the legal counterparty at signing, dated parent/ownership evidence, and verified allocations across any JV. For distributional incidence, still need local procurement, imports, wages and profits, subcontract payments, and recipient locations. A verified employer parent is not a substitute.
+
+## Replication
+
+From the repo root: `python3 workstreams/058-domestic-foreign-bounds/bounds.py` (prints JSON; compare with results.json). [PROTOCOL.md](PROTOCOL.md) was committed before obtaining this workstream's row-level results (`ebb2f6e`). Script pins the Git blob of each of five derived files across frozen workstreams 054, 055 and 057. It rejects checksum drift, orphan/duplicate keys, negative or fractional-cent amounts, award/member total discrepancies and evidence mismatches. Synthetic checks cover mixed/unknown country, zero observations and deliberately corrupt joins. No new personal or raw supplier data are published here. Source/terms: World Bank borrower-reported [Contract Awards in Investment Project Financing](https://datacatalog.worldbank.org/search/dataset/0066219/contract-awards-in-investment-project-financing-since-fy-2020), CC BY 4.0 as recorded by the [Africa](../054-africa-awards-pilot/README.md) and [Andean](../055-latam-awards-pilot/README.md) pilots; 057 supplies separately qualified source adjudications. No ownership probabilities, causal estimates, or population weights applied.
