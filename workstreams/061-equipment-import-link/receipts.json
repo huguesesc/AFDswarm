@@ -1,0 +1,82 @@
+[
+  {
+    "reporter": 686,
+    "year": 2022,
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+    "raw_sha256": "9013bcbbc3d4b4e3c77ef5a127e9c477b8f834b98aa087603a3f2e9c2a083f90",
+    "canonical_data_sha256": "dd5692131b2dd1611a9f54ea9dd5696a53b8649cb34077d92810af0a39d765ff",
+    "rows": 1,
+    "flags": {
+      "classificationCode": "H6",
+      "isOriginalClassification": true,
+      "qty": 0.14,
+      "qtyUnitCode": 5,
+      "isQtyEstimated": true,
+      "cifvalue": 29504.757,
+      "primaryValue": 29504.757,
+      "isAggregate": true,
+      "isReported": false
+    },
+    "project_import_value_usd": null
+  },
+  {
+    "reporter": 686,
+    "year": 2023,
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+    "raw_sha256": "627eccbd52e7efc438709a4d4d2bb694d53647962dbb5a1a44d06a3156d6af85",
+    "canonical_data_sha256": "f611418b60b7b6a2c58edbfece15e0723e2433657db058ddf1032a988acd8573",
+    "rows": 1,
+    "flags": {
+      "classificationCode": "H6",
+      "isOriginalClassification": true,
+      "qty": 187.495,
+      "qtyUnitCode": 5,
+      "isQtyEstimated": true,
+      "cifvalue": 50231810.451,
+      "primaryValue": 50231810.451,
+      "isAggregate": true,
+      "isReported": false
+    },
+    "project_import_value_usd": null
+  },
+  {
+    "reporter": 504,
+    "year": 2023,
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=504&partnerCode=0&flowCode=M&cmdCode=860310&partner2Code=0&customsCode=C00&motCode=0",
+    "raw_sha256": "1b9c2a98fc81315cbe994572ee07fb59cb7304ca8ce4e16afdf31c6449eac7f2",
+    "canonical_data_sha256": "cbd8ddb7c4711b6eb231c619ad5d17b589e595a8fa8b0786d378e9a26d25a140",
+    "rows": 1,
+    "flags": {
+      "classificationCode": "H6",
+      "isOriginalClassification": true,
+      "qty": 11.318,
+      "qtyUnitCode": 5,
+      "isQtyEstimated": true,
+      "cifvalue": 30792383.561,
+      "primaryValue": 30792383.561,
+      "isAggregate": true,
+      "isReported": false
+    },
+    "project_import_value_usd": null
+  },
+  {
+    "reporter": 504,
+    "year": 2024,
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=504&partnerCode=0&flowCode=M&cmdCode=860310&partner2Code=0&customsCode=C00&motCode=0",
+    "raw_sha256": "dc1a18c896a03b65b910c17bf12b924aae824cc1634110eb97877e9c11225286",
+    "canonical_data_sha256": "1c7baab21b928ccc0fa9905e1661552de71a1ae18049c7bc0d7794f729240865",
+    "rows": 1,
+    "flags": {
+      "classificationCode": "H6",
+      "isOriginalClassification": true,
+      "qty": 21.0,
+      "qtyUnitCode": 5,
+      "isQtyEstimated": false,
+      "cifvalue": 81165298.371,
+      "primaryValue": 81165298.371,
+      "isAggregate": true,
+      "isReported": false
+    },
+    "project_import_value_usd": null
+  }
+]
