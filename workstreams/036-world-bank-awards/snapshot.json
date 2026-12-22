@@ -1,0 +1,162 @@
+{
+  "bare_param_controls": {
+    "P156505": {
+      "all_rows_match_requested_id": false,
+      "count": 303259,
+      "count_matches_unfiltered": true,
+      "first_rows_match_unfiltered": true,
+      "rows_returned": 3
+    },
+    "P500625": {
+      "all_rows_match_requested_id": false,
+      "count": 303259,
+      "count_matches_unfiltered": true,
+      "first_rows_match_unfiltered": true,
+      "rows_returned": 3
+    }
+  },
+  "negative_count": 0,
+  "projects": {
+    "P156505": {
+      "bank_contracts_repeated_across_rows": 0,
+      "borrower_refs_linking_multiple_bank_contracts": 0,
+      "excess_identical_full_rows": 0,
+      "min_max_signing_dates": [
+        "2019-07-28",
+        "2023-04-19"
+      ],
+      "missing_bank_id": 0,
+      "missing_borrower_ref": 0,
+      "missing_signing_date": 0,
+      "missing_supplier_id": 0,
+      "missing_usd_amount": 0,
+      "nonpositive_reported_amounts": 0,
+      "observed_columns": [
+        "as_of_date",
+        "borrower_contract_reference_number",
+        "borrower_country",
+        "borrower_country_code",
+        "contract_description",
+        "contract_signed___calendar_year",
+        "contract_signing_date",
+        "fiscal_year",
+        "procurement_category",
+        "procurement_method",
+        "project_global_practice",
+        "project_id",
+        "project_name",
+        "region",
+        "review_type",
+        "supplier",
+        "supplier_contract_amount_usd",
+        "supplier_country",
+        "supplier_country_code",
+        "supplier_id",
+        "wb_contract_number"
+      ],
+      "public_plan_spotcheck": {
+        "all_award_dates_equal_plan": true,
+        "award_rows": 1,
+        "award_signing_dates": [
+          "12-Feb-2020"
+        ],
+        "distinct_bank_contracts": 1,
+        "normalized_borrower_ref": "VU-MIPU-49346-CW-RFB",
+        "plan_actual_signing": "12-Feb-2020"
+      },
+      "repeated_contracts_different_nonmissing_amounts": 0,
+      "repeated_contracts_distinct_supplier_ids": 0,
+      "repeated_contracts_equal_nonmissing_amounts": 0,
+      "review_type_row_counts": {
+        "Post": 32,
+        "Prior": 6
+      },
+      "row_as_of_dates": [
+        "21-Dec-2026"
+      ],
+      "rows": 38,
+      "unique_bank_contracts_nonmissing": 38,
+      "unique_borrower_refs_nonmissing": 38
+    },
+    "P500625": {
+      "bank_contracts_repeated_across_rows": 1,
+      "borrower_refs_linking_multiple_bank_contracts": 3,
+      "excess_identical_full_rows": 0,
+      "min_max_signing_dates": [
+        "2024-06-17",
+        "2026-10-01"
+      ],
+      "missing_bank_id": 0,
+      "missing_borrower_ref": 0,
+      "missing_signing_date": 0,
+      "missing_supplier_id": 0,
+      "missing_usd_amount": 0,
+      "nonpositive_reported_amounts": 0,
+      "observed_columns": [
+        "as_of_date",
+        "borrower_contract_reference_number",
+        "borrower_country",
+        "borrower_country_code",
+        "contract_description",
+        "contract_signed___calendar_year",
+        "contract_signing_date",
+        "fiscal_year",
+        "procurement_category",
+        "procurement_method",
+        "project_global_practice",
+        "project_id",
+        "project_name",
+        "region",
+        "review_type",
+        "supplier",
+        "supplier_contract_amount_usd",
+        "supplier_country",
+        "supplier_country_code",
+        "supplier_id",
+        "wb_contract_number"
+      ],
+      "repeated_contracts_different_nonmissing_amounts": 0,
+      "repeated_contracts_distinct_supplier_ids": 1,
+      "repeated_contracts_equal_nonmissing_amounts": 1,
+      "review_type_row_counts": {
+        "Post": 24,
+        "Prior": 11
+      },
+      "row_as_of_dates": [
+        "21-Dec-2026"
+      ],
+      "rows": 35,
+      "unique_bank_contracts_nonmissing": 34,
+      "unique_borrower_refs_nonmissing": 27
+    }
+  },
+  "requests": {
+    "bare_P156505": {
+      "response_sha256": "7f4f268b0af94c00ed1f504455277531df3b2582dc3cf09007d98cb97c0e27bb",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&project_id=P156505&top=3&type=json"
+    },
+    "bare_P500625": {
+      "response_sha256": "7f4f268b0af94c00ed1f504455277531df3b2582dc3cf09007d98cb97c0e27bb",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&project_id=P500625&top=3&type=json"
+    },
+    "explicit_P156505": {
+      "response_sha256": "649a15ae011d1f42a743740d604cb7905b836aab464c777021a8e6223ca31b62",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P156505%27&top=1000&type=json"
+    },
+    "explicit_P500625": {
+      "response_sha256": "c283da7e2fbe97a9074e55dcf2408dbb52ff0d48dbaa526d7e92de99734dccdf",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P500625%27&top=1000&type=json"
+    },
+    "negative": {
+      "response_sha256": "9c941a105f9d3a90fd44e079c1a430257ed4dd14bdc95d73646599e6d3c9f1c1",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&filter=project_id%3D%27P000000%27&top=3&type=json"
+    },
+    "unfiltered": {
+      "response_sha256": "7f4f268b0af94c00ed1f504455277531df3b2582dc3cf09007d98cb97c0e27bb",
+      "url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00005&resourceId=RS00005&top=3&type=json"
+    }
+  },
+  "retrieved_utc": "2026-12-22T01:45:45.200688+00:00",
+  "source": "World Bank Group, Contract Awards in Investment Project Financing (Since FY 2020), CC BY 4.0; authors' aggregate checks",
+  "unfiltered_count": 303259
+}
