@@ -1,0 +1,77 @@
+[
+  {
+    "id": "baci_release",
+    "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/release_notes_202601.pdf",
+    "date": "2026-12-22",
+    "private_copy_status": "<urlopen error timed out>",
+    "web_reference_status": "Official January 22 release notes viewed"
+  },
+  {
+    "id": "baci_catalogue",
+    "url": "https://www.economie-internationale.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=37",
+    "date": "2026-12-22",
+    "status": 200,
+    "bytes": 29294,
+    "sha256": "6530f000af0995180d1a68f9a4a14b2af0dfcf9c88091b403c6be5006a207abe"
+  },
+  {
+    "id": "baci_documentation",
+    "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html",
+    "date": "2026-12-22",
+    "private_copy_status": "<urlopen error timed out>",
+    "web_reference_status": "Unavailable; not relied on"
+  },
+  {
+    "id": "un_api",
+    "url": "https://comtrade.un.org/en/api-docs",
+    "date": "2026-12-22",
+    "private_copy_status": "HTTP Error 403: Forbidden",
+    "web_reference_status": "Official API documentation viewed"
+  },
+  {
+    "id": "un_licence",
+    "url": "https://comtrade.un.org/en/license-agreement",
+    "date": "2026-12-22",
+    "private_copy_status": "HTTP Error 403: Forbidden",
+    "web_reference_status": "Official licence section 5 viewed"
+  },
+  {
+    "id": "etalab",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+    "date": "2026-12-22",
+    "status": 200,
+    "bytes": 98944,
+    "sha256": "bb91cfecc90a4e8aa9cc98f78b338483d17b1468f11790200be2557072b5093f"
+  },
+  {
+    "id": "hs2017",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Detail/EN/2089/854140",
+    "date": "2026-12-22",
+    "status": 200,
+    "bytes": 42577,
+    "sha256": "0d47fb93383255186f8596775ed041b4a846e3f6dcd0c18dd97c0c603c8d0953"
+  },
+  {
+    "id": "hs2022",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1685_2022e.pdf?la=en",
+    "date": "2026-12-22",
+    "private_copy_status": "HTTP Error 403: Forbidden",
+    "web_reference_status": "Official WCO chapter 85 page 17 viewed"
+  },
+  {
+    "id": "coverage",
+    "url": "https://www.un.org/en/desa/new-and-enhanced-trade-data-your-fingertips",
+    "date": "2026-12-22",
+    "status": 200,
+    "bytes": 81996,
+    "sha256": "5393c2e7e20a66a27aa615fadd1587b306dc3897760abddb12eca9658faa3766"
+  },
+  {
+    "id": "baci_units",
+    "url": "https://www2.cepii.fr/PDF_PUB/panorama/pa2020-01_en.pdf",
+    "date": "2026-12-22",
+    "status": 200,
+    "bytes": 875748,
+    "sha256": "b2f317b334062e55e0babf4903650aabfb73e8b1720e33c06b33ebf7d9f6212e"
+  }
+]

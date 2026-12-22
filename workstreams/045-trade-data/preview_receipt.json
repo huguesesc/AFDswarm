@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-22",
+  "protocol_commit": "5ca9c5d29a8f3727944bcc9f97011be7caa49243",
+  "query": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=508&partnerCode=156&flowCode=M&cmdCode=850421&partner2Code=0&customsCode=C00&motCode=0",
+  "http_status": 200,
+  "nbytes": 968,
+  "sha256": "ff5e7aed50523305f20ca0a6dd839b018983674da12ecc7246d85ce7b5598def",
+  "rows": 1,
+  "keys": {
+    "period": "2022",
+    "reporterCode": 508,
+    "partnerCode": 156,
+    "partner2Code": 0,
+    "flowCode": "M",
+    "cmdCode": "850421",
+    "motCode": 0,
+    "customsCode": "C00"
+  },
+  "flags": {
+    "classificationCode": "H5",
+    "isOriginalClassification": true,
+    "isReported": false,
+    "qtyUnitAbbr": null,
+    "aggrLevel": null
+  },
+  "non_null": [
+    "qty",
+    "netWgt",
+    "primaryValue",
+    "cifvalue",
+    "fobvalue"
+  ],
+  "no_keys": [
+    "projectId",
+    "contractId",
+    "awardId",
+    "supplierId",
+    "customsDeclarationId"
+  ]
+}

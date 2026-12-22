@@ -1,0 +1,3 @@
+# Metadata check protocol (2026-12-22 UTC)
+
+This is a source-feasibility review, not a preregistration of the thesis or pilot 062. Public catalogue text, the 2026 OECD annex, and its country/industry lists have already been consulted. Prospective check, before fetching the linked OECD regular-table ReadMe workbook: retrieve it without credentials, verify that the file is a readable XLSX and report its worksheets and the literal identifiers available for construction, electrical equipment and value added. If identifiers are absent, document absence; do not infer archive-level column names or run multiplier estimates here. Cache only ordinary public documentation and its date/URL/checksum, not full matrices, gated files or licensed raw observations.
