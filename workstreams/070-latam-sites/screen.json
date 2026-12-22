@@ -1,0 +1,74 @@
+{
+  "BR": {
+    "contains_country": 53,
+    "dated_eligible": 24,
+    "receipts": [
+      {
+        "nbytes": 16954,
+        "sha256": "989f55f9be3a287c12c86dee72a0c1ab2c8e859196e32b87a9f0f91c8026f82c",
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Cdate%2Cmin_concours_annee_signature&where=recipient_country_code%3D%27BR%27&order_by=iati_identifier&limit=100&offset=0"
+      }
+    ],
+    "sector_counts": {
+      "energy": 0,
+      "transport": 2,
+      "water": 5
+    },
+    "sole_country": 24,
+    "undated": 0
+  },
+  "CO": {
+    "contains_country": 72,
+    "dated_eligible": 29,
+    "receipts": [
+      {
+        "nbytes": 23015,
+        "sha256": "e316b25a7ffd0d985dfe08834d1cae4a06ec175a898da6328061ef87b6d82bbe",
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Cdate%2Cmin_concours_annee_signature&where=recipient_country_code%3D%27CO%27&order_by=iati_identifier&limit=100&offset=0"
+      }
+    ],
+    "sector_counts": {
+      "energy": 0,
+      "transport": 1,
+      "water": 1
+    },
+    "sole_country": 30,
+    "undated": 1
+  },
+  "EC": {
+    "contains_country": 46,
+    "dated_eligible": 16,
+    "receipts": [
+      {
+        "nbytes": 14889,
+        "sha256": "9d238810bebe5cc52bea250c0c49194a18a13c48a0e105f65d093937f1e554f1",
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Cdate%2Cmin_concours_annee_signature&where=recipient_country_code%3D%27EC%27&order_by=iati_identifier&limit=100&offset=0"
+      }
+    ],
+    "sector_counts": {
+      "energy": 0,
+      "transport": 0,
+      "water": 2
+    },
+    "sole_country": 16,
+    "undated": 0
+  },
+  "PE": {
+    "contains_country": 44,
+    "dated_eligible": 17,
+    "receipts": [
+      {
+        "nbytes": 14367,
+        "sha256": "a53852ebb716d82fc6bd9dae275b4d2106e8269a5e50eec47219f0685822471d",
+        "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?select=iati_identifier%2Crecipient_country_code%2Ctitle_narrative%2Csector_code%2Cdate%2Cmin_concours_annee_signature&where=recipient_country_code%3D%27PE%27&order_by=iati_identifier&limit=100&offset=0"
+      }
+    ],
+    "sector_counts": {
+      "energy": 0,
+      "transport": 0,
+      "water": 0
+    },
+    "sole_country": 17,
+    "undated": 0
+  }
+}

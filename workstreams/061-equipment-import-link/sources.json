@@ -1,0 +1,90 @@
+{
+  "sen-cetud": {
+    "url": "https://cetud.sn/reception-de-121-bus-articules/",
+    "bytes": 395079,
+    "sha256": "5c82f557cbcf775babbe908579fc6ddaee323e5a3c12df64c12f0b5ba2f1af8f",
+    "status": 200
+  },
+  "sen-operator": {
+    "url": "https://www.sunubrt.sn/reception-de-la-flotte-des-121-bus-articules-brt-100-electriques/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "mor-order": {
+    "url": "https://www.alstom.com/sites/alstom.com/files/2021/01/19/20201105_PR_Alstom_Casablanca_Citadis_lines_3_4_FR.pdf",
+    "bytes": 105117,
+    "sha256": "6c4a92193e1cf408dc9b866c9981974424010992382a93a5fe80cabf94e3a155",
+    "status": 200
+  },
+  "mor-electric": {
+    "url": "https://www.colas.com/sites/g/files/tkmtob366/files/2025-08/cp_colas_rail_tramway_de_casablanca_nouveau_contrat.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "mor-service": {
+    "url": "https://casatransport.ma/storage/presses/24-10/GCNfBuTcS0ndK6EJkpKhAB0yaj7DsFdkD4xQ5lq7.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "mor-operator": {
+    "url": "https://www.casatramway.ma/actualites/communique-de-presse/lancement-des-lignes-t3-t4",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "hs-bus": {
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Detail/EN/2089/870240",
+    "bytes": 42324,
+    "sha256": "af85253344a1d90de231db544d25bd74327664d4b9e29bf4dc349f4be25afaf8",
+    "status": 200
+  },
+  "hs-rail": {
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Detail/EN/2089/860310",
+    "bytes": 42525,
+    "sha256": "3d424ade8b22c472e3f4db910776887405198a3c8532f05c7f4224d0e447c9fd",
+    "status": 200
+  },
+  "terms": {
+    "url": "https://uncomtrade.org/docs/re-dissemination-of-data/",
+    "bytes": 480259,
+    "sha256": "eb3a647607d252f01574aae2ba82af0fce40fc385712da1f9a6629661165c0b7",
+    "status": 200
+  },
+  "686-2022": {
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+    "status": 200,
+    "bytes": 953,
+    "sha256": "9013bcbbc3d4b4e3c77ef5a127e9c477b8f834b98aa087603a3f2e9c2a083f90",
+    "first_attempt": {
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "686-2023": {
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+    "status": 200,
+    "bytes": 966,
+    "sha256": "627eccbd52e7efc438709a4d4d2bb694d53647962dbb5a1a44d06a3156d6af85",
+    "first_attempt": {
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=686&partnerCode=0&flowCode=M&cmdCode=870240&partner2Code=0&customsCode=C00&motCode=0",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "504-2023": {
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=504&partnerCode=0&flowCode=M&cmdCode=860310&partner2Code=0&customsCode=C00&motCode=0",
+    "bytes": 965,
+    "sha256": "1b9c2a98fc81315cbe994572ee07fb59cb7304ca8ce4e16afdf31c6449eac7f2",
+    "status": 200
+  },
+  "504-2024": {
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=504&partnerCode=0&flowCode=M&cmdCode=860310&partner2Code=0&customsCode=C00&motCode=0",
+    "bytes": 959,
+    "sha256": "dc1a18c896a03b65b910c17bf12b924aae824cc1634110eb97877e9c11225286",
+    "status": 200
+  },
+  "hs22": {
+    "url": "https://unctadstat.unctad.org/EN/Classifications/DimEnvironmentalSectors_HS2022_Hierarchy.pdf",
+    "error": "HTTP Error 403: Forbidden",
+    "retry_after": "not specified"
+  },
+  "unit": {
+    "url": "https://comtradeplus.un.org/en/reference-tables?table=qtyunit",
+    "error": "HTTP Error 403: Forbidden",
+    "retry_after": "not specified"
+  }
+}
