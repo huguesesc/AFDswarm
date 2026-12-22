@@ -1,0 +1,129 @@
+{
+  "checked_utc": "2026-12-22",
+  "scope": "Documentation only; exact downloaded bytes archived privately when retrieval succeeded. HTTP errors describe the anonymous raw-source client, not universal availability.",
+  "sources": [
+    {
+      "source": "oecd",
+      "url": "https://www.oecd.org/en/data/datasets/inter-country-input-output-tables.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "annex",
+      "url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ICIO2026annex.pdf",
+      "final_url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ICIO2026annex.pdf",
+      "status": 200,
+      "bytes": 444197,
+      "sha256": "8918e862bb715cb2fb693ceb69cfbc99fc988c6a6d0c28cf1a24678acd8f2aed"
+    },
+    {
+      "source": "readme",
+      "url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ReadMe_ICIO_small.xlsx",
+      "final_url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ReadMe_ICIO_small.xlsx",
+      "status": 200,
+      "bytes": 324512,
+      "sha256": "2808e636bcf94390f379e4d55db954aaf900d6231dac76814d5e715614e8608f"
+    },
+    {
+      "source": "oecd_rights",
+      "url": "https://www.oecd.org/en/about/terms-conditions.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "methods",
+      "url": "https://doi.org/10.1787/5a5d0665-en",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "wiod",
+      "url": "https://www.rug.nl/ggdc/valuechain/wiod/wiod-2016-release?lang=en",
+      "final_url": "https://www.rug.nl/ggdc/valuechain/wiod/wiod-2016-release?lang=en",
+      "status": 200,
+      "bytes": 48923,
+      "sha256": "82d8107c04de8b6a6411e40285a9ccaabf07e8d7fb6454581598ee99579c7d75"
+    },
+    {
+      "source": "wiod_meta",
+      "url": "https://research.rug.nl/en/datasets/world-input-output-database-2016-release-2000-2014/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "eora",
+      "url": "https://www.eora.org/common/",
+      "final_url": "https://www.eora.org/common/",
+      "status": 200,
+      "bytes": 117291,
+      "sha256": "096b48d99e1a0510fe47d4feef8f655a77cf42a2aababed05dffcbdba9a2b5f3"
+    },
+    {
+      "source": "eora_full",
+      "url": "https://www.eora.org/",
+      "final_url": "https://www.eora.org/",
+      "status": 200,
+      "bytes": 68318,
+      "sha256": "68a3688b174308cb7d428f8c5da5e7289ccec877fb45287be9b4a3116c94a181"
+    },
+    {
+      "source": "eora_classic",
+      "url": "https://classic.worldmrio.com/eora26/",
+      "final_url": "https://classic.worldmrio.com/eora26/",
+      "status": 200,
+      "bytes": 25623,
+      "sha256": "0bcc8387a9c1a7d4e16f82728fb8f32411160564ee1cc670a8daded6c35d60a4"
+    },
+    {
+      "source": "eora_rights",
+      "url": "https://www.eora.org/licensing",
+      "final_url": "https://www.eora.org/licensing",
+      "status": 200,
+      "bytes": 64074,
+      "sha256": "64c527d7d5f2ad6edb218581c6522e33c89321fb9c784890bd54e6cc66969182"
+    },
+    {
+      "source": "gtap",
+      "url": "https://gtap.agecon.purdue.edu/resources/res_display.asp?RecordID=7617",
+      "final_url": "https://gtap.agecon.purdue.edu/resources/res_display.asp?RecordID=7617",
+      "status": 200,
+      "bytes": 41161,
+      "sha256": "937a1d83fb7e042dc33ac005d6ff5a72ad22ebe0137103cf6885c38921dbe338"
+    },
+    {
+      "source": "gtap_regions",
+      "url": "https://gtap.agecon.purdue.edu/databases/regions.aspx?Version=12.211",
+      "final_url": "https://gtap.agecon.purdue.edu/databases/regions.aspx?Version=12.211",
+      "status": 200,
+      "bytes": 72890,
+      "sha256": "1f95e690385136a84e5a376b469b67570284e09f2fb2825c28df7ad13237279e"
+    },
+    {
+      "source": "gtap_sectors",
+      "url": "https://www.gtap.agecon.purdue.edu/databases/v12/v12_sectors.aspx",
+      "final_url": "https://www.gtap.agecon.purdue.edu/databases/v12/v12_sectors.aspx",
+      "status": 200,
+      "bytes": 36417,
+      "sha256": "ecf0f0a87483cc822fd54fadda0b1ce3f09969af89aca9adbb14e686de1dd34a"
+    },
+    {
+      "source": "gtap_rights",
+      "url": "https://gtap.agecon.purdue.edu/databases/documents/GTAP12DataBase_TermsConditions.pdf",
+      "final_url": "https://gtap.agecon.purdue.edu/databases/documents/GTAP12DataBase_TermsConditions.pdf",
+      "status": 200,
+      "bytes": 173840,
+      "sha256": "73d6995b6cb583255c5d589418004b9e7cda70dc7555d336d525a34e1e01a6ca"
+    },
+    {
+      "source": "eclac",
+      "url": "https://www.cepal.org/en/events/global-input-output-tables-tools-analysis-integration-latin-america-world",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "eclac_sut",
+      "url": "https://www.cepal.org/en/notes/eclac-statistics-division-presents-repository-supply-and-use-tables-and-input-output-tables",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "eclac_crosswalk",
+      "url": "https://www.cepal.org/sites/default/files/events/files/advances_in_lac_io_table_-_eclac_paper_7_june.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}
