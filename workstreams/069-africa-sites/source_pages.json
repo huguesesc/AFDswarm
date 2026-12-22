@@ -1,0 +1,32 @@
+{
+  "ke": {
+    "url": "https://www.afd.fr/en/projects/last-mile-connectivity-project-lmcp-financing-electricity-connections-across-rural-areas",
+    "bytes": 102726,
+    "sha256": "028bac0cc758ae700eac0342707776d512b82e3da70c41228334163ffdf7da82"
+  },
+  "sn": {
+    "url": "https://www.afd.fr/sites/default/files/pdfs/restructuration-du-reseau-de-transport-collectif-de-dakar-14702-fr.pdf",
+    "bytes": 67177,
+    "sha256": "f2b33cb7a138a2df75a8bcf4b2fe82f231896ac223ff60f41fdcce310e71654d"
+  },
+  "sn2": {
+    "url": "https://www.afd.fr/fr/actualites/communique-de-presse/global-gateway/equipe-europe-et-senegal/modernisation-reseau-transport-dakar",
+    "bytes": 74269,
+    "sha256": "beff940d69efffce2e3bd37d6808eb78b9c2af4630e65609c81da5c0ecbe4721"
+  },
+  "ma": {
+    "url": "https://www.afd.fr/fr/projets/extension-de-la-deuxieme-ligne-du-reseau-de-tramway-de-rabat-sale",
+    "bytes": 99478,
+    "sha256": "f255af66787382a3d4842972b7f2f767f592843237e1d90221af9f92816af641"
+  },
+  "ke_retnet": {
+    "url": "https://www.afd.fr/en/projects/kenya-electricity-transmission-network-reinforcement-retnet",
+    "bytes": 105038,
+    "sha256": "d3781a2c15137fd13b642ffda559bd0f9fe4abf8e777186b005fe6850c8b7b04"
+  },
+  "ma_casa": {
+    "url": "https://www.afd.fr/fr/actualites/communique-de-presse/l-afd-soutient-casa-transport-realisation-deux-nouvelles-lignes-tramway-ameliorer-mobilite-des-casablancais",
+    "bytes": 71484,
+    "sha256": "330e2741cc8457a98e3a0db328e9a30531623a9358aff6de94347fae76dcf4d3"
+  }
+}
