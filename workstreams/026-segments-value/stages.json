@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "date": "2026-12-22",
+  "unit_of_coding": "One identifiable source line or event at a declared reporting boundary, not one row per activity named in a contract.",
+  "stages": [
+    {
+      "code": "DES",
+      "label": "Design",
+      "definition": "Define, specify or independently review the proposed asset or capital upgrade.",
+      "include": "Feasibility, drawings, surveys and design review; design changes made during construction still qualify.",
+      "exclude": "Site inspection certifying work already done is CON; general safeguards/owner administration are not design by default.",
+      "monetary": "Priced design fee by deliverable, certified consultant fee, or uniquely matched cash transfer; record basis.",
+      "physical": "Accepted design packages (count) or documented engineering hours (input); not a physical asset completed.",
+      "evidence": "Fee schedule plus acceptance certificate or dated timesheet; separate subcontracted studies and pass-through expenses before interpreting fee as producer value."
+    },
+    {
+      "code": "EQU",
+      "label": "Equipment supply",
+      "definition": "Provide identifiable plant, vehicles, systems or other installed durable equipment to the project.",
+      "include": "Supply of pumps, rolling stock or control hardware; object delivered at a stated boundary. Separately evidenced factory testing integral to supply stays here.",
+      "exclude": "Temporary contractor machinery and consumables embedded in works are inputs of those works; separable on-site installation is CON. Do not reclassify locally brokered imports as domestic fabrication.",
+      "monetary": "Source-price supply lot or invoice with trade terms, freight, duty, tax and import boundary; observed assembler cost or importer margin only when supported.",
+      "physical": "Units received by make/specification; nameplate kW is capacity, not generated kWh.",
+      "evidence": "Priced bill or supply contract and bill of lading/delivery receipt; shipment, receipt, installation and payment remain distinct."
+    },
+    {
+      "code": "CON",
+      "label": "Construction and on-site integration",
+      "definition": "Build, expand, install or commission an asset as part of its creation or major improvement.",
+      "include": "Civil works, on-site installation, commissioning for acceptance, construction supervision, or documented major rehabilitation.",
+      "exclude": "Operation of a completed asset is OPR. Works that merely restore baseline performance are MNT. Materials within civil works are not additional end-purchaser contracts.",
+      "monetary": "Priced bill-of-quantities line, certified net-period work, or attributable contractor payment; advances do not measure work performed.",
+      "physical": "m3 of concrete accepted; km of specified road completed; functional test passed (count). Planned physical targets are not actuals.",
+      "evidence": "BoQ plus progress certificate/acceptance test; record if cumulative, certification period, prior certificates, retention and variations."
+    },
+    {
+      "code": "OPR",
+      "label": "Operation",
+      "definition": "Run the asset to deliver its ongoing service after handover or documented entry into service.",
+      "include": "Dispatch, treatment, toll collection, staffing and ordinary energy use while providing service; actual service can start section by section.",
+      "exclude": "Maintenance is not an automatic portion of operating expenditure; tariff receipts are revenue, not the operator fee or a user benefit.",
+      "monetary": "Operator fee, operating cost or service revenue, each as a separate measure, with period, scope and counterparty. A concession forecast is not cash.",
+      "physical": "m3 of treated water actually delivered, passenger trips, or metered kWh supplied per stated period; coverage or nameplate capacity is not use.",
+      "evidence": "Operating statement, meter/traffic log or service-fee invoice; distinguish buyer's expenditure from operator receipts and throughput from welfare."
+    },
+    {
+      "code": "MNT",
+      "label": "Maintenance",
+      "definition": "Preserve or restore the asset to its existing service condition, without an evidenced major capacity or service-life improvement.",
+      "include": "Inspection, servicing, ordinary repairs, and component replacement within a routine work order; warranty service may have a quantity but no separately observed price.",
+      "exclude": "Evidence of a major extension/improvement starts a new capital work package; use DES/EQU/CON by deliverable. Spending size or operation date alone is not evidence.",
+      "monetary": "Itemised service work order, certified maintenance fee, or separately matched payment; a maintenance allowance is a budget, not actual spending.",
+      "physical": "Completed service visits or lane-km actually maintained per period; maintenance backlog is a stock rather than works performed.",
+      "evidence": "Work orders and acceptance logs; tag planned versus completed and asset condition vs baseline. Bundled multiyear O&M fee stays unsplit unless itemised."
+    }
+  ],
+  "allocation_status": {
+    "single": "Exactly one supported stage; the source narrows the amount/quantity to it.",
+    "mixed_unallocated": "More than one stage is evidenced but no defensible split at this measure's basis. List supported candidate codes; stage=null.",
+    "unknown": "Not enough evidence to tell which stage. stage=null; keep reason.",
+    "outside": "Financial, land, tax or administrative item outside the five production stages at this boundary. stage=null; do not silently discard."
+  },
+  "basis": {
+    "budget": "Estimate or ceiling, not a liability or cash.",
+    "award": "Notice of selection or stated award value, not signed terms or cash.",
+    "signed_price": "Signed price at identified version, including whether maximum or committed.",
+    "invoiced": "Supplier claim; not certified work or cash.",
+    "certified": "Approved work or service; label gross/net and period/cumulative.",
+    "paid": "Matched transaction on named payer-payee leg; advances/refunds/retentions separately identified.",
+    "actual_operating_cost": "Incurred input or service cost for stated operator and accounting period; not necessarily cash.",
+    "service_revenue": "Observed operator revenue: mark billed, accrued or cash-received and period.",
+    "physical_target": "Planned amount with unit, scope and due date; not actual delivery.",
+    "physical_actual": "Dated delivered/accepted/used/maintained or worked quantity; include unit, event and observation period."
+  },
+  "missingness": [
+    "observed",
+    "not_reported_in_source",
+    "not_reviewed",
+    "not_applicable",
+    "conflicting"
+  ],
+  "row_contract": "Include project, package, source line/event, parent line and hierarchy, basis, date type/period, cited locator/version, classification status & evidence. Keep original gross amount/currency/price and physical units, payer/payee and quantity basis as applicable. Zero only if positively reported. Code stages per measure; an unallocated payment can be linked to an independently identified physical item without assigning the payment to it."
+}
