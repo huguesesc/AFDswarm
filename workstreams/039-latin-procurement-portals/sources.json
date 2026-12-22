@@ -1,0 +1,81 @@
+{
+  "CO_catalog": {
+    "url": "https://www.datos.gov.co/Estad-sticas-Nacionales/SECOP-II-Contratos-Electr-nicos/jbjy-vk9h",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 664740,
+    "sha256": "f01d2158509f5f2b36d25a03042afbcd4fc5d6a9a1dbb044a757c495c7b6195f"
+  },
+  "CO_launch": {
+    "url": "https://www.colombiacompra.gov.co/archivos/pregunta-frecuente/cuando-comenzo-a-operar-secop-ii",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 391985,
+    "sha256": "7fa1548ae0678705fe5f598f95b5ebaaf276f38e5daf1e1b1450d73c3ee035a8"
+  },
+  "CO_groups_schema": {
+    "url": "https://www.datos.gov.co/api/views/ceth-n4bn",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 62177,
+    "sha256": "477a45274e540dfb655390578b84159f9fdbaccbca526aca49b6d5a80bee6d1c",
+    "license": "CC_40_BY_SA",
+    "fields": [
+      "codigo_grupo",
+      "codigo_participante",
+      "nit_participante",
+      "tipo_empresa_participante",
+      "ubicaci_n_participante",
+      "fecha_creaci_n_participante",
+      "participacion"
+    ]
+  },
+  "BR_portal": {
+    "url": "https://www.gov.br/pncp/pt-br/pncp",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 288285,
+    "sha256": "a79b541c555d8af68733c092515a6ffaf13cc400be6342ab75caa049c390a655"
+  },
+  "BR_access": {
+    "url": "https://www.gov.br/pncp/pt-br/acesso-a-informacao/copy_of_dados-abertos",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 227167,
+    "sha256": "2c90dbe7d05373da8e0d6ebb246ddce7806c8850c9556d779cfb969a6cb96157"
+  },
+  "BR_contract_manual": {
+    "url": "https://pncp.gov.br/manual/pt-br/latest/contrato_empenho/consultar_contratos_ou_empenhos_de_uma_contratacao.html",
+    "accessed_utc": "2026-12-22",
+    "error": "HTTPError",
+    "http_status": 503
+  },
+  "CL_example": {
+    "url": "https://www.chilecompra.cl/api/",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 407130,
+    "sha256": "68a7f72cbbf33a6d0e120084b0e7484052d778a2b0ad5f0c8e8fc4e3690b2095"
+  },
+  "CL_coverage": {
+    "url": "https://data.open-contracting.org/en/publication/144",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 52354,
+    "sha256": "713907f2cb8a580679deb27628ba4b2309dff4de80357887a475477a3cb00e47"
+  },
+  "CL_ocds": {
+    "url": "https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 1051,
+    "sha256": "cf940b43bf320131f5b498a47409750def4147734a0a6910a07af45fbb00e73c"
+  },
+  "CL_collector": {
+    "url": "https://kingfisher-collect.readthedocs.io/en/latest/_modules/kingfisher_scrapy/spiders/chile_compra_api_releases.html",
+    "accessed_utc": "2026-12-22",
+    "http_status": 200,
+    "bytes": 21570,
+    "sha256": "d15e9dcc2634a1f4647d80d8a44cb32f956f3f38f70915f30c1b0d78091cbfb1"
+  }
+}
