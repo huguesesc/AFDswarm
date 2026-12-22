@@ -1,0 +1,258 @@
+{
+  "BR_page": {
+    "bytes": 17145,
+    "sha256": "fa9e5969fb584dc14a29ac16ab9a1f6b73022cfbfbb272d5c0ea30cda55ed27c",
+    "status": 200,
+    "summary": {
+      "envelope_keys": [
+        "data",
+        "empty",
+        "numeroPagina",
+        "paginasRestantes",
+        "totalPaginas",
+        "totalRegistros"
+      ],
+      "row1_fields": {
+        "anoContrato": "int",
+        "categoriaProcesso": "dict",
+        "codigoPaisFornecedor": "null",
+        "dataAssinatura": "str",
+        "dataAtualizacao": "str",
+        "dataAtualizacaoGlobal": "str",
+        "dataPublicacaoPncp": "str",
+        "dataVigenciaFim": "str",
+        "dataVigenciaInicio": "str",
+        "emendaParlamentar": "null",
+        "frutoAdesao": "null",
+        "identificadorCipi": "null",
+        "informacaoComplementar": "null",
+        "niFornecedor": "str",
+        "niFornecedorSubContratado": "null",
+        "nomeFornecedorSubContratado": "null",
+        "nomeRazaoSocialFornecedor": "str",
+        "numeroContratoEmpenho": "str",
+        "numeroControlePNCP": "str",
+        "numeroControlePncpAta": "null",
+        "numeroControlePncpCompra": "str",
+        "numeroParcelas": "int",
+        "numeroRetificacao": "int",
+        "objetoContrato": "str",
+        "orgaoEntidade": "dict",
+        "orgaoSubRogado": "null",
+        "processo": "str",
+        "receita": "bool",
+        "sequencialContrato": "int",
+        "temRemanejamento": "null",
+        "tipoContrato": "dict",
+        "tipoPessoa": "str",
+        "tipoPessoaSubContratada": "null",
+        "unidadeOrgao": "dict",
+        "unidadeSubRogada": "null",
+        "urlCipi": "null",
+        "usuarioNome": "str",
+        "valorAcumulado": "float",
+        "valorGlobal": "float",
+        "valorInicial": "float",
+        "valorParcela": "float"
+      },
+      "rows_on_page": 10,
+      "unit_keys": [
+        "codigoIbge",
+        "codigoUnidade",
+        "municipioNome",
+        "nomeUnidade",
+        "ufNome",
+        "ufSigla"
+      ]
+    },
+    "url": "https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20250102&dataFinal=20250102&pagina=1&tamanhoPagina=10",
+    "utc": "2026-12-22T01:47:48.491144+00:00"
+  },
+  "BR_schema": {
+    "bytes": 36855,
+    "sha256": "66e41326c3eb4ed09e72816ecdaa01fdf9e7269664d3b93134a206b5dc12accb",
+    "status": 200,
+    "summary": {
+      "licence": null,
+      "query": {
+        "cnpjOrgao": {
+          "type": "string"
+        },
+        "codigoUnidadeAdministrativa": {
+          "type": "string"
+        },
+        "dataFinal": {
+          "type": "string"
+        },
+        "dataInicial": {
+          "type": "string"
+        },
+        "pagina": {
+          "format": "int32",
+          "minimum": 1,
+          "type": "integer"
+        },
+        "tamanhoPagina": {
+          "format": "int32",
+          "maximum": 500,
+          "minimum": 10,
+          "type": "integer"
+        },
+        "usuarioId": {
+          "format": "int64",
+          "type": "integer"
+        }
+      },
+      "version": "1.0"
+    },
+    "url": "https://pncp.gov.br/api/consulta/v3/api-docs",
+    "utc": "2026-12-22T01:47:45.492480+00:00"
+  },
+  "CL_release": {
+    "bytes": 52290,
+    "sha256": "3ab6f34242d4706b7e727a831cf3501359c20b6db580c749aaa52c5addb0e154",
+    "status": 200,
+    "summary": {
+      "award_keys": [
+        "date",
+        "description",
+        "documents",
+        "id",
+        "items",
+        "status",
+        "suppliers",
+        "title",
+        "value"
+      ],
+      "contract_keys": [],
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "package_keys": [
+        "license",
+        "publicationPolicy",
+        "publishedDate",
+        "publisher",
+        "releases",
+        "uri",
+        "version"
+      ],
+      "releases": 2,
+      "sections": [
+        [
+          "buyer",
+          "date",
+          "id",
+          "initiationType",
+          "language",
+          "ocid",
+          "parties",
+          "tag",
+          "tender"
+        ],
+        [
+          "awards",
+          "buyer",
+          "date",
+          "id",
+          "initiationType",
+          "language",
+          "ocid",
+          "parties",
+          "tag"
+        ]
+      ],
+      "tender_keys": [
+        "awardPeriod",
+        "description",
+        "enquiryPeriod",
+        "hasEnquiries",
+        "id",
+        "items",
+        "procurementMethod",
+        "procurementMethodDetails",
+        "procuringEntity",
+        "status",
+        "tenderPeriod",
+        "tenderers",
+        "title"
+      ],
+      "value_keys": [
+        "amount",
+        "currency"
+      ]
+    },
+    "url": "https://api.mercadopublico.cl/APISOCDS/OCDS/allrelease/1509-5-L114",
+    "utc": "2026-12-22T01:47:48.725067+00:00"
+  },
+  "CO_row": {
+    "bytes": 145,
+    "sha256": "9131cb1489470e41e2928fd80cd79096109d15b5b67c014639d27a382c7c8ed6",
+    "status": 200,
+    "summary": {
+      "fields": {
+        "estado_contrato": "str",
+        "id_contrato": "str",
+        "proceso_de_compra": "str",
+        "valor_del_contrato": "str"
+      },
+      "rows": 1
+    },
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=id_contrato%2Cproceso_de_compra%2Cestado_contrato%2Cvalor_del_contrato&%24order=id_contrato+ASC&%24limit=1",
+    "utc": "2026-12-22T01:47:45.490488+00:00"
+  },
+  "CO_schema": {
+    "bytes": 36967,
+    "sha256": "f15a00e5fd28d0f332c1737f6021f0a53bb23de6d1eb152daf6ad5444301b882",
+    "status": 200,
+    "summary": {
+      "columns": 95,
+      "currency_like_field": [],
+      "data_updated": 1797845100,
+      "fields": {
+        "ciudad": {
+          "type": "text"
+        },
+        "codigo_proveedor": {
+          "type": "text"
+        },
+        "departamento": {
+          "type": "text"
+        },
+        "direcci_n_de_ejecuci_n_del_contrato": {
+          "type": "text"
+        },
+        "es_grupo": {
+          "type": "text"
+        },
+        "estado_contrato": {
+          "type": "text"
+        },
+        "id_contrato": {
+          "type": "text"
+        },
+        "origen_de_los_recursos": {
+          "type": "text"
+        },
+        "proceso_de_compra": {
+          "type": "text"
+        },
+        "tipodocproveedor": {
+          "type": "text"
+        },
+        "valor_del_contrato": {
+          "type": "number"
+        },
+        "valor_pagado": {
+          "type": "number"
+        }
+      },
+      "license": {
+        "logoUrl": "images/licenses/cc30bysa.png",
+        "name": "Creative Commons Attribution | Share Alike 4.0 International",
+        "termsLink": "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+      },
+      "source_created": null
+    },
+    "url": "https://www.datos.gov.co/api/views/jbjy-vk9h",
+    "utc": "2026-12-22T01:47:45.487109+00:00"
+  }
+}

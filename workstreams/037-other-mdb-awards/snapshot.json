@@ -1,0 +1,37 @@
+{
+  "amount_storage_types": {
+    "idb_amount": "text",
+    "total_amount": "text"
+  },
+  "api_reported_row_total_not_unique_contracts": 159639,
+  "catalogue_schema_columns": 34,
+  "dedicated_currency_field": false,
+  "distinct_nonblank_contract_ids": 5,
+  "first_project": "UR-L1174",
+  "idb_amount_zero_first_five": 3,
+  "nonblank_first_five": {
+    "awarded_firm_country_code": 5,
+    "awarded_firm_name": 5,
+    "contract_id": 5,
+    "idb_amount": 5,
+    "operation_country_code": 5,
+    "project_number": 5,
+    "signature_date": 5,
+    "total_amount": 5
+  },
+  "observed_contract_years": [
+    "2021",
+    "2024",
+    "2025"
+  ],
+  "record_ids": [
+    2331741,
+    2331742,
+    2331743,
+    2331744,
+    2331745
+  ],
+  "response_bytes": 8002,
+  "response_sha256": "82c29a2e06c27b9393677c1106d41c43a283591d392ec83c8abb45822ae1a898",
+  "total_amount_zero_first_five": 2
+}
