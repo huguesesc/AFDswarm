@@ -1,0 +1,1971 @@
+{
+  "drop_los_merinos": {
+    "eligible_projects_for_contrast": 5,
+    "equal_project_high_minus_low_pp_bounds": [
+      6.206,
+      6.206
+    ],
+    "fixed_bins": {
+      "100k-<1m": {
+        "at_least_one_local_n_bounds": [
+          23,
+          23
+        ],
+        "classes": {
+          "foreign_only": 8,
+          "local_only": 23
+        },
+        "n": 31,
+        "presence_pct_bounds": [
+          74.194,
+          74.194
+        ],
+        "register_usd": "11503849.61",
+        "whole_award_value_exposure_pct_bounds": [
+          70.227,
+          70.227
+        ]
+      },
+      "1m-<10m": {
+        "at_least_one_local_n_bounds": [
+          11,
+          11
+        ],
+        "classes": {
+          "foreign_only": 5,
+          "local_only": 9,
+          "mixed": 2
+        },
+        "n": 16,
+        "presence_pct_bounds": [
+          68.75,
+          68.75
+        ],
+        "register_usd": "55259835.62",
+        "whole_award_value_exposure_pct_bounds": [
+          55.93,
+          55.93
+        ]
+      },
+      "<100k": {
+        "at_least_one_local_n_bounds": [
+          82,
+          82
+        ],
+        "classes": {
+          "foreign_only": 1,
+          "local_only": 82
+        },
+        "n": 83,
+        "presence_pct_bounds": [
+          98.795,
+          98.795
+        ],
+        "register_usd": "2381024.37",
+        "whole_award_value_exposure_pct_bounds": [
+          99.983,
+          99.983
+        ]
+      },
+      ">=10m": {
+        "at_least_one_local_n_bounds": [
+          2,
+          2
+        ],
+        "classes": {
+          "foreign_only": 1,
+          "local_only": 2
+        },
+        "n": 3,
+        "presence_pct_bounds": [
+          66.667,
+          66.667
+        ],
+        "register_usd": "188762684.27",
+        "whole_award_value_exposure_pct_bounds": [
+          93.645,
+          93.645
+        ]
+      }
+    },
+    "pooled": {
+      "at_least_one_local_n_bounds": [
+        118,
+        118
+      ],
+      "classes": {
+        "foreign_only": 15,
+        "local_only": 116,
+        "mixed": 2
+      },
+      "n": 133,
+      "presence_pct_bounds": [
+        88.722,
+        88.722
+      ],
+      "register_usd": "257907393.87",
+      "whole_award_value_exposure_pct_bounds": [
+        84.578,
+        84.578
+      ]
+    },
+    "pooled_high": {
+      "at_least_one_local_n_bounds": [
+        55,
+        55
+      ],
+      "classes": {
+        "foreign_only": 10,
+        "local_only": 53,
+        "mixed": 2
+      },
+      "n": 65,
+      "presence_pct_bounds": [
+        84.615,
+        84.615
+      ],
+      "register_usd": "245744875.07",
+      "whole_award_value_exposure_pct_bounds": [
+        85.171,
+        85.171
+      ]
+    },
+    "pooled_low": {
+      "at_least_one_local_n_bounds": [
+        60,
+        60
+      ],
+      "classes": {
+        "foreign_only": 5,
+        "local_only": 60
+      },
+      "n": 65,
+      "presence_pct_bounds": [
+        92.308,
+        92.308
+      ],
+      "register_usd": "7775964.87",
+      "whole_award_value_exposure_pct_bounds": [
+        57.158,
+        57.158
+      ]
+    },
+    "project": {
+      "P120014": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 7,
+            "local_only": 1,
+            "mixed": 1
+          },
+          "n": 9,
+          "presence_pct_bounds": [
+            22.222,
+            22.222
+          ],
+          "register_usd": "32961080.62",
+          "whole_award_value_exposure_pct_bounds": [
+            14.702,
+            14.702
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            1,
+            1
+          ],
+          "classes": {
+            "foreign_only": 3,
+            "mixed": 1
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            25,
+            25
+          ],
+          "register_usd": "27541181.55",
+          "whole_award_value_exposure_pct_bounds": [
+            10.011,
+            10.011
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          25,
+          25
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 4
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "3330963.76",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P132515": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            13,
+            13
+          ],
+          "classes": {
+            "local_only": 13
+          },
+          "n": 13,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "28887351.18",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "26903186.45",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1278567.03",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P145559": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            10,
+            10
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 10
+          },
+          "n": 12,
+          "presence_pct_bounds": [
+            83.333,
+            83.333
+          ],
+          "register_usd": "4544055.17",
+          "whole_award_value_exposure_pct_bounds": [
+            78.636,
+            78.636
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 4
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "3359625.43",
+          "whole_award_value_exposure_pct_bounds": [
+            71.104,
+            71.104
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -33.333,
+          -33.333
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1184429.74",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P151439": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 4
+          },
+          "n": 5,
+          "presence_pct_bounds": [
+            80,
+            80
+          ],
+          "register_usd": "9481877.51",
+          "whole_award_value_exposure_pct_bounds": [
+            99.996,
+            99.996
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "local_only": 2
+          },
+          "n": 2,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "6378497.61",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          50,
+          50
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            1,
+            1
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 1
+          },
+          "n": 2,
+          "presence_pct_bounds": [
+            50,
+            50
+          ],
+          "register_usd": "1511358.98",
+          "whole_award_value_exposure_pct_bounds": [
+            99.973,
+            99.973
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P156186": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            89,
+            89
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 88,
+            "mixed": 1
+          },
+          "n": 94,
+          "presence_pct_bounds": [
+            94.681,
+            94.681
+          ],
+          "register_usd": "182033029.39",
+          "whole_award_value_exposure_pct_bounds": [
+            94.129,
+            94.129
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            42,
+            42
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 41,
+            "mixed": 1
+          },
+          "n": 47,
+          "presence_pct_bounds": [
+            89.362,
+            89.362
+          ],
+          "register_usd": "181562384.03",
+          "whole_award_value_exposure_pct_bounds": [
+            94.114,
+            94.114
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -10.638,
+          -10.638
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            47,
+            47
+          ],
+          "classes": {
+            "local_only": 47
+          },
+          "n": 47,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "470645.36",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P165300": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {},
+          "n": 0,
+          "presence_pct_bounds": [
+            null,
+            null
+          ],
+          "register_usd": "0.00",
+          "whole_award_value_exposure_pct_bounds": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  },
+  "drop_project_maxima": {
+    "eligible_projects_for_contrast": 5,
+    "equal_project_high_minus_low_pp_bounds": [
+      9.826,
+      9.826
+    ],
+    "fixed_bins": {
+      "100k-<1m": {
+        "at_least_one_local_n_bounds": [
+          23,
+          23
+        ],
+        "classes": {
+          "foreign_only": 8,
+          "local_only": 23
+        },
+        "n": 31,
+        "presence_pct_bounds": [
+          74.194,
+          74.194
+        ],
+        "register_usd": "11503849.61",
+        "whole_award_value_exposure_pct_bounds": [
+          70.227,
+          70.227
+        ]
+      },
+      "1m-<10m": {
+        "at_least_one_local_n_bounds": [
+          10,
+          10
+        ],
+        "classes": {
+          "foreign_only": 5,
+          "local_only": 8,
+          "mixed": 2
+        },
+        "n": 15,
+        "presence_pct_bounds": [
+          66.667,
+          66.667
+        ],
+        "register_usd": "54170946.43",
+        "whole_award_value_exposure_pct_bounds": [
+          55.044,
+          55.044
+        ]
+      },
+      "<100k": {
+        "at_least_one_local_n_bounds": [
+          82,
+          82
+        ],
+        "classes": {
+          "foreign_only": 1,
+          "local_only": 82
+        },
+        "n": 83,
+        "presence_pct_bounds": [
+          98.795,
+          98.795
+        ],
+        "register_usd": "2381024.37",
+        "whole_award_value_exposure_pct_bounds": [
+          99.983,
+          99.983
+        ]
+      },
+      ">=10m": {
+        "at_least_one_local_n_bounds": [
+          0,
+          0
+        ],
+        "classes": {},
+        "n": 0,
+        "presence_pct_bounds": [
+          null,
+          null
+        ],
+        "register_usd": "0.00",
+        "whole_award_value_exposure_pct_bounds": [
+          null,
+          null
+        ]
+      }
+    },
+    "pooled": {
+      "at_least_one_local_n_bounds": [
+        115,
+        115
+      ],
+      "classes": {
+        "foreign_only": 14,
+        "local_only": 113,
+        "mixed": 2
+      },
+      "n": 129,
+      "presence_pct_bounds": [
+        89.147,
+        89.147
+      ],
+      "register_usd": "68055820.41",
+      "whole_award_value_exposure_pct_bounds": [
+        59.183,
+        59.183
+      ]
+    },
+    "pooled_high": {
+      "at_least_one_local_n_bounds": [
+        54,
+        54
+      ],
+      "classes": {
+        "foreign_only": 9,
+        "local_only": 52,
+        "mixed": 2
+      },
+      "n": 63,
+      "presence_pct_bounds": [
+        85.714,
+        85.714
+      ],
+      "register_usd": "58687834.62",
+      "whole_award_value_exposure_pct_bounds": [
+        58.344,
+        58.344
+      ]
+    },
+    "pooled_low": {
+      "at_least_one_local_n_bounds": [
+        58,
+        58
+      ],
+      "classes": {
+        "foreign_only": 5,
+        "local_only": 58
+      },
+      "n": 63,
+      "presence_pct_bounds": [
+        92.063,
+        92.063
+      ],
+      "register_usd": "7507072.77",
+      "whole_award_value_exposure_pct_bounds": [
+        55.624,
+        55.624
+      ]
+    },
+    "project": {
+      "P120014": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 6,
+            "local_only": 1,
+            "mixed": 1
+          },
+          "n": 8,
+          "presence_pct_bounds": [
+            25,
+            25
+          ],
+          "register_usd": "20966029.26",
+          "whole_award_value_exposure_pct_bounds": [
+            23.114,
+            23.114
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 1,
+            "mixed": 1
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            50,
+            50
+          ],
+          "register_usd": "17635065.50",
+          "whole_award_value_exposure_pct_bounds": [
+            27.479,
+            27.479
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          50,
+          50
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 4
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "3330963.76",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P132515": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            12,
+            12
+          ],
+          "classes": {
+            "local_only": 12
+          },
+          "n": 12,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "18152683.34",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "16874116.31",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1278567.03",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P145559": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            9,
+            9
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 9
+          },
+          "n": 11,
+          "presence_pct_bounds": [
+            81.818,
+            81.818
+          ],
+          "register_usd": "3455165.98",
+          "whole_award_value_exposure_pct_bounds": [
+            71.903,
+            71.903
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            3,
+            3
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 3
+          },
+          "n": 5,
+          "presence_pct_bounds": [
+            60,
+            60
+          ],
+          "register_usd": "2270736.24",
+          "whole_award_value_exposure_pct_bounds": [
+            57.247,
+            57.247
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -40,
+          -40
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            5,
+            5
+          ],
+          "classes": {
+            "local_only": 5
+          },
+          "n": 5,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "942229.74",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P151439": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 4
+          },
+          "n": 5,
+          "presence_pct_bounds": [
+            80,
+            80
+          ],
+          "register_usd": "9481877.51",
+          "whole_award_value_exposure_pct_bounds": [
+            99.996,
+            99.996
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "local_only": 2
+          },
+          "n": 2,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "6378497.61",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          50,
+          50
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            1,
+            1
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 1
+          },
+          "n": 2,
+          "presence_pct_bounds": [
+            50,
+            50
+          ],
+          "register_usd": "1511358.98",
+          "whole_award_value_exposure_pct_bounds": [
+            99.973,
+            99.973
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P156186": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            88,
+            88
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 87,
+            "mixed": 1
+          },
+          "n": 93,
+          "presence_pct_bounds": [
+            94.624,
+            94.624
+          ],
+          "register_usd": "16000064.32",
+          "whole_award_value_exposure_pct_bounds": [
+            33.206,
+            33.206
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            41,
+            41
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 40,
+            "mixed": 1
+          },
+          "n": 46,
+          "presence_pct_bounds": [
+            89.13,
+            89.13
+          ],
+          "register_usd": "15529418.96",
+          "whole_award_value_exposure_pct_bounds": [
+            31.182,
+            31.182
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -10.87,
+          -10.87
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            46,
+            46
+          ],
+          "classes": {
+            "local_only": 46
+          },
+          "n": 46,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "443953.26",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P165300": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {},
+          "n": 0,
+          "presence_pct_bounds": [
+            null,
+            null
+          ],
+          "register_usd": "0.00",
+          "whole_award_value_exposure_pct_bounds": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  },
+  "excluded_amounts": {
+    "missing": 0,
+    "nonpositive": 0
+  },
+  "goods_works": {
+    "eligible_projects_for_contrast": 4,
+    "equal_project_high_minus_low_pp_bounds": [
+      0,
+      0
+    ],
+    "fixed_bins": {
+      "100k-<1m": {
+        "at_least_one_local_n_bounds": [
+          13,
+          13
+        ],
+        "classes": {
+          "foreign_only": 2,
+          "local_only": 13
+        },
+        "n": 15,
+        "presence_pct_bounds": [
+          86.667,
+          86.667
+        ],
+        "register_usd": "6113554.85",
+        "whole_award_value_exposure_pct_bounds": [
+          78.636,
+          78.636
+        ]
+      },
+      "1m-<10m": {
+        "at_least_one_local_n_bounds": [
+          7,
+          7
+        ],
+        "classes": {
+          "foreign_only": 3,
+          "local_only": 7
+        },
+        "n": 10,
+        "presence_pct_bounds": [
+          70,
+          70
+        ],
+        "register_usd": "38464452.08",
+        "whole_award_value_exposure_pct_bounds": [
+          62.299,
+          62.299
+        ]
+      },
+      "<100k": {
+        "at_least_one_local_n_bounds": [
+          36,
+          36
+        ],
+        "classes": {
+          "foreign_only": 1,
+          "local_only": 36
+        },
+        "n": 37,
+        "presence_pct_bounds": [
+          97.297,
+          97.297
+        ],
+        "register_usd": "1169440.55",
+        "whole_award_value_exposure_pct_bounds": [
+          99.965,
+          99.965
+        ]
+      },
+      ">=10m": {
+        "at_least_one_local_n_bounds": [
+          1,
+          1
+        ],
+        "classes": {
+          "foreign_only": 2,
+          "local_only": 1
+        },
+        "n": 3,
+        "presence_pct_bounds": [
+          33.333,
+          33.333
+        ],
+        "register_usd": "273937551.53",
+        "whole_award_value_exposure_pct_bounds": [
+          3.919,
+          3.919
+        ]
+      }
+    },
+    "pooled": {
+      "at_least_one_local_n_bounds": [
+        57,
+        57
+      ],
+      "classes": {
+        "foreign_only": 8,
+        "local_only": 57
+      },
+      "n": 65,
+      "presence_pct_bounds": [
+        87.692,
+        87.692
+      ],
+      "register_usd": "319684999.01",
+      "whole_award_value_exposure_pct_bounds": [
+        12.723,
+        12.723
+      ]
+    },
+    "pooled_high": {
+      "at_least_one_local_n_bounds": [
+        28,
+        28
+      ],
+      "classes": {
+        "foreign_only": 4,
+        "local_only": 28
+      },
+      "n": 32,
+      "presence_pct_bounds": [
+        87.5,
+        87.5
+      ],
+      "register_usd": "311391959.27",
+      "whole_award_value_exposure_pct_bounds": [
+        11.368,
+        11.368
+      ]
+    },
+    "pooled_low": {
+      "at_least_one_local_n_bounds": [
+        28,
+        28
+      ],
+      "classes": {
+        "foreign_only": 4,
+        "local_only": 28
+      },
+      "n": 32,
+      "presence_pct_bounds": [
+        87.5,
+        87.5
+      ],
+      "register_usd": "7587442.04",
+      "whole_award_value_exposure_pct_bounds": [
+        60.21,
+        60.21
+      ]
+    },
+    "project": {
+      "P120014": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "27802744.75",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 3
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "24784132.63",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 3
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "3018612.12",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P132515": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            13,
+            13
+          ],
+          "classes": {
+            "local_only": 13
+          },
+          "n": 13,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "28887351.18",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "26903186.45",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1278567.03",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P145559": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {},
+          "n": 0,
+          "presence_pct_bounds": [
+            null,
+            null
+          ],
+          "register_usd": "0.00",
+          "whole_award_value_exposure_pct_bounds": [
+            null,
+            null
+          ]
+        }
+      },
+      "P151439": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 4
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "260689709.84",
+          "whole_award_value_exposure_pct_bounds": [
+            3.637,
+            3.637
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 2
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "257586329.94",
+          "whole_award_value_exposure_pct_bounds": [
+            2.476,
+            2.476
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 2
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "3103379.90",
+          "whole_award_value_exposure_pct_bounds": [
+            99.987,
+            99.987
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P156186": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            40,
+            40
+          ],
+          "classes": {
+            "local_only": 40
+          },
+          "n": 40,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "2305193.24",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            20,
+            20
+          ],
+          "classes": {
+            "local_only": 20
+          },
+          "n": 20,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "2118310.25",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            20,
+            20
+          ],
+          "classes": {
+            "local_only": 20
+          },
+          "n": 20,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "186882.99",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P165300": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {},
+          "n": 0,
+          "presence_pct_bounds": [
+            null,
+            null
+          ],
+          "register_usd": "0.00",
+          "whole_award_value_exposure_pct_bounds": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  },
+  "observed": {
+    "eligible_projects_for_contrast": 5,
+    "equal_project_high_minus_low_pp_bounds": [
+      -3.794,
+      -3.794
+    ],
+    "fixed_bins": {
+      "100k-<1m": {
+        "at_least_one_local_n_bounds": [
+          23,
+          23
+        ],
+        "classes": {
+          "foreign_only": 8,
+          "local_only": 23
+        },
+        "n": 31,
+        "presence_pct_bounds": [
+          74.194,
+          74.194
+        ],
+        "register_usd": "11503849.61",
+        "whole_award_value_exposure_pct_bounds": [
+          70.227,
+          70.227
+        ]
+      },
+      "1m-<10m": {
+        "at_least_one_local_n_bounds": [
+          11,
+          11
+        ],
+        "classes": {
+          "foreign_only": 5,
+          "local_only": 9,
+          "mixed": 2
+        },
+        "n": 16,
+        "presence_pct_bounds": [
+          68.75,
+          68.75
+        ],
+        "register_usd": "55259835.62",
+        "whole_award_value_exposure_pct_bounds": [
+          55.93,
+          55.93
+        ]
+      },
+      "<100k": {
+        "at_least_one_local_n_bounds": [
+          82,
+          82
+        ],
+        "classes": {
+          "foreign_only": 1,
+          "local_only": 82
+        },
+        "n": 83,
+        "presence_pct_bounds": [
+          98.795,
+          98.795
+        ],
+        "register_usd": "2381024.37",
+        "whole_award_value_exposure_pct_bounds": [
+          99.983,
+          99.983
+        ]
+      },
+      ">=10m": {
+        "at_least_one_local_n_bounds": [
+          2,
+          2
+        ],
+        "classes": {
+          "foreign_only": 2,
+          "local_only": 2
+        },
+        "n": 4,
+        "presence_pct_bounds": [
+          50,
+          50
+        ],
+        "register_usd": "439970516.60",
+        "whole_award_value_exposure_pct_bounds": [
+          40.177,
+          40.177
+        ]
+      }
+    },
+    "pooled": {
+      "at_least_one_local_n_bounds": [
+        118,
+        118
+      ],
+      "classes": {
+        "foreign_only": 16,
+        "local_only": 116,
+        "mixed": 2
+      },
+      "n": 134,
+      "presence_pct_bounds": [
+        88.06,
+        88.06
+      ],
+      "register_usd": "509115226.20",
+      "whole_award_value_exposure_pct_bounds": [
+        42.846,
+        42.846
+      ]
+    },
+    "pooled_high": {
+      "at_least_one_local_n_bounds": [
+        55,
+        55
+      ],
+      "classes": {
+        "foreign_only": 11,
+        "local_only": 53,
+        "mixed": 2
+      },
+      "n": 66,
+      "presence_pct_bounds": [
+        83.333,
+        83.333
+      ],
+      "register_usd": "496952707.40",
+      "whole_award_value_exposure_pct_bounds": [
+        42.117,
+        42.117
+      ]
+    },
+    "pooled_low": {
+      "at_least_one_local_n_bounds": [
+        61,
+        61
+      ],
+      "classes": {
+        "foreign_only": 5,
+        "local_only": 61
+      },
+      "n": 66,
+      "presence_pct_bounds": [
+        92.424,
+        92.424
+      ],
+      "register_usd": "9367985.79",
+      "whole_award_value_exposure_pct_bounds": [
+        64.439,
+        64.439
+      ]
+    },
+    "project": {
+      "P120014": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 7,
+            "local_only": 1,
+            "mixed": 1
+          },
+          "n": 9,
+          "presence_pct_bounds": [
+            22.222,
+            22.222
+          ],
+          "register_usd": "32961080.62",
+          "whole_award_value_exposure_pct_bounds": [
+            14.702,
+            14.702
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            1,
+            1
+          ],
+          "classes": {
+            "foreign_only": 3,
+            "mixed": 1
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            25,
+            25
+          ],
+          "register_usd": "27541181.55",
+          "whole_award_value_exposure_pct_bounds": [
+            10.011,
+            10.011
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          25,
+          25
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {
+            "foreign_only": 4
+          },
+          "n": 4,
+          "presence_pct_bounds": [
+            0,
+            0
+          ],
+          "register_usd": "3330963.76",
+          "whole_award_value_exposure_pct_bounds": [
+            0,
+            0
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P132515": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            13,
+            13
+          ],
+          "classes": {
+            "local_only": 13
+          },
+          "n": 13,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "28887351.18",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "26903186.45",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1278567.03",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 1
+      },
+      "P145559": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            10,
+            10
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 10
+          },
+          "n": 12,
+          "presence_pct_bounds": [
+            83.333,
+            83.333
+          ],
+          "register_usd": "4544055.17",
+          "whole_award_value_exposure_pct_bounds": [
+            78.636,
+            78.636
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 4
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "3359625.43",
+          "whole_award_value_exposure_pct_bounds": [
+            71.104,
+            71.104
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -33.333,
+          -33.333
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            6,
+            6
+          ],
+          "classes": {
+            "local_only": 6
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "1184429.74",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P151439": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            4,
+            4
+          ],
+          "classes": {
+            "foreign_only": 2,
+            "local_only": 4
+          },
+          "n": 6,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "260689709.84",
+          "whole_award_value_exposure_pct_bounds": [
+            3.637,
+            3.637
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 2
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "257586329.94",
+          "whole_award_value_exposure_pct_bounds": [
+            2.476,
+            2.476
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          0,
+          0
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            2,
+            2
+          ],
+          "classes": {
+            "foreign_only": 1,
+            "local_only": 2
+          },
+          "n": 3,
+          "presence_pct_bounds": [
+            66.667,
+            66.667
+          ],
+          "register_usd": "3103379.90",
+          "whole_award_value_exposure_pct_bounds": [
+            99.987,
+            99.987
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P156186": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            89,
+            89
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 88,
+            "mixed": 1
+          },
+          "n": 94,
+          "presence_pct_bounds": [
+            94.681,
+            94.681
+          ],
+          "register_usd": "182033029.39",
+          "whole_award_value_exposure_pct_bounds": [
+            94.129,
+            94.129
+          ]
+        },
+        "high": {
+          "at_least_one_local_n_bounds": [
+            42,
+            42
+          ],
+          "classes": {
+            "foreign_only": 5,
+            "local_only": 41,
+            "mixed": 1
+          },
+          "n": 47,
+          "presence_pct_bounds": [
+            89.362,
+            89.362
+          ],
+          "register_usd": "181562384.03",
+          "whole_award_value_exposure_pct_bounds": [
+            94.114,
+            94.114
+          ]
+        },
+        "high_minus_low_pp_bounds": [
+          -10.638,
+          -10.638
+        ],
+        "low": {
+          "at_least_one_local_n_bounds": [
+            47,
+            47
+          ],
+          "classes": {
+            "local_only": 47
+          },
+          "n": 47,
+          "presence_pct_bounds": [
+            100,
+            100
+          ],
+          "register_usd": "470645.36",
+          "whole_award_value_exposure_pct_bounds": [
+            100,
+            100
+          ]
+        },
+        "omitted_middle": 0
+      },
+      "P165300": {
+        "all": {
+          "at_least_one_local_n_bounds": [
+            0,
+            0
+          ],
+          "classes": {},
+          "n": 0,
+          "presence_pct_bounds": [
+            null,
+            null
+          ],
+          "register_usd": "0.00",
+          "whole_award_value_exposure_pct_bounds": [
+            null,
+            null
+          ]
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "054-africa-awards-pilot/awards.csv": "e9810a7ec9cd2c694d7ca5be1f2a105ac68b59455018cc8f03f853c344d6625d",
+    "054-africa-awards-pilot/members.csv": "5c879e56865f129152463c7c7690ac39db4c70d889d79476b7f6ddb0927abad9",
+    "055-latam-awards-pilot/awards.csv": "94bf2e9f5ab8a5f83d67781a4b1f7b1725ff47f39a3523bdf9e1905711ded93f",
+    "055-latam-awards-pilot/members.csv": "0297a5a1167ba54d713edbff5df4b4b54ea36b37b50285659e96b1eef25c37e1"
+  }
+}

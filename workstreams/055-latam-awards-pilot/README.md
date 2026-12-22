@@ -1,5 +1,7 @@
 # Andean procurement pilot: published goods and works awards
 
+> **Valuation correction (22 December 2026):** the figures below are frozen World Bank supplier-register amounts, not original signed prices or payments. For Los Merinos, the register reports USD 251,207,832.33, versus USD 161,964,713.00 for the original signed award in the borrower’s audit and World Bank procurement plan. The reason for the exact difference is unverified. [Read the source comparison and sensitivity](../067-pilot-data-integrity/USAGE_NOTE.md).
+
 **Preliminary descriptive result.** A four-year signing window on three prespecified World Bank investment projects yielded 19 procurement contracts and 28 award–supplier rows. Six Ecuador awards account for USD 260,689,709.84 and 13 Peru awards for USD 28,887,351.18 in reported award values. The Colombian project returned zero source rows, not a zero-value metro investment. This is a nonrepresentative World Bank comparator, not an AFD sample or a measure of local gains.
 
 | Country / project | API rows, all dates and categories | Outside signing window | Inside window, not goods/works | Eligible awards / member rows | Multiple-member awards | Reported award USD |
