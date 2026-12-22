@@ -28,7 +28,10 @@ if sys.argv[1:] == ['--live']:
     assert all(row[k] == v for k,v in (r['keys'] | r['flags']).items())
     assert all(row[k] is not None for k in r['non_null'])
     assert not set(r['no_keys']).intersection(row)
-    assert len(data) == r['nbytes'] and hashlib.sha256(data).hexdigest() == r['sha256'], 'Response bytes changed since capture; review before substituting'
-    print('PASS: live observation identity, field checks and exact response fingerprint')
+    normalized = json.dumps(obj['data'],sort_keys=True,separators=(',', ':')).encode('utf-8')
+    assert hashlib.sha256(normalized).hexdigest() == r['repeat_audit']['canonical_data_sha256'], 'Observation changed; inspect before updating pinned receipt'
+    raw_hash = hashlib.sha256(data).hexdigest()
+    print('PASS: live observation identity, fields and canonical observation hash')
+    print('Whole response identical to first retrieval:', raw_hash == r['sha256'], 'bytes:', len(data), 'SHA-256:', raw_hash)
 elif sys.argv[1:]:
     raise SystemExit('Usage: python3 check.py [--live]')

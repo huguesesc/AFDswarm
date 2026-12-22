@@ -36,5 +36,12 @@
     "awardId",
     "supplierId",
     "customsDeclarationId"
-  ]
+  ],
+  "repeat_audit": {
+    "nbytes": 968,
+    "raw_sha256": "5e6701c4f162ba5e5f23415364be07c11a13c42c2ef0aaae2a39b1105182eccf",
+    "canonical_data_sha256": "93ab9dad91c413f3a39701243ad0a025d08d0a0a9e1a597e490d4511d88c444a",
+    "normalization": "Python json.dumps(parsed['data'], sort_keys=True, separators=(',', ':')).encode('utf-8')",
+    "note": "Two repeat responses had the same canonical data hash; raw-envelope fingerprint differed from first retrieval. The API includes elapsedTime. The original raw payload was not retained so attribution of the original byte difference to elapsedTime alone is unverified."
+  }
 }
