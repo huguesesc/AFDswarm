@@ -1,0 +1,151 @@
+{
+  "access_date_utc": "2026-12-22",
+  "source": "French Treasury and Ministry for Europe and Foreign Affairs; French DAC notification, not OECD-bulk verification",
+  "catalog_data_processed": "2026-05-20T13:58:11.110000+00:00",
+  "license": "Licence Ouverte v2.0 (Etalab)",
+  "catalog_trace": {
+    "url": "https://data.aide-developpement.gouv.fr/api/explore/v2.1/catalog/datasets/aide-publique-au-developpement",
+    "bytes": 37912,
+    "sha256": "9c602ec05f310a0d4b69fbb151fe14e3737131954419bd0d703c5f33ce0cf8a1"
+  },
+  "page_traces": [
+    {
+      "url": "https://data.aide-developpement.gouv.fr/api/explore/v2.1/catalog/datasets/aide-publique-au-developpement/records?where=annee_de_declaration+%3E%3D+date%272023-01-01%27+AND+annee_de_declaration+%3C+date%272024-01-01%27+AND+pays_beneficiaire+%3D+%27Albanie%27&select=annee_de_declaration%2Ccode_agence%2Cagence%2Cnum_identification_snpc%2Cnumero_de_projet%2Cpays_beneficiaire%2Ccode_objet%2Ccode_canal_de_transfert%2Ccode_type_de_financement%2Ccode_modalite_de_cooperation%2Cengagements_k_eur%2Cmontant_verse_k_eur%2Cengagements_k_usd%2Cmontant_verse_k_usd&order_by=code_agence%2C+num_identification_snpc%2C+numero_de_projet%2C+code_objet&limit=100&offset=0",
+      "bytes": 28041,
+      "sha256": "6491b5d5331ec26826c889aa99583d74d93ab0a85a2bb8b0f3da5379aad2e666"
+    }
+  ],
+  "denominator_all_agencies": 58,
+  "agencies": [
+    [
+      "12",
+      "Ministère de l'intérieur",
+      1
+    ],
+    [
+      "13",
+      "Ministère de l'agriculture",
+      1
+    ],
+    [
+      "17",
+      "Ministère de l'enseignement supérieur et de la recherche",
+      3
+    ],
+    [
+      "2",
+      "BPI France (ex. Natixis)",
+      2
+    ],
+    [
+      "3",
+      "Agence française de développement",
+      13
+    ],
+    [
+      "44",
+      "Proparco",
+      1
+    ],
+    [
+      "47",
+      "Institut de recherche pour le développement (IRD)",
+      1
+    ],
+    [
+      "6",
+      "Ministère des affaires étrangères",
+      33
+    ],
+    [
+      "8",
+      "Collectivités territoriales",
+      3
+    ]
+  ],
+  "nonempty_donor_project_number": 17,
+  "nonempty_reported_crs_id": 58,
+  "matched_donor_project_numbers": [
+    "CAL100301",
+    "CAL100302",
+    "CAL100303",
+    "CAL100401",
+    "CAL100402"
+  ],
+  "unmatched_target_strings": [
+    "CAL1003",
+    "CAL1004"
+  ],
+  "matching_provider_rows": [
+    {
+      "code_agence": "3",
+      "agence": "Agence française de développement",
+      "num_identification_snpc": "2023AFD00098",
+      "numero_de_projet": "CAL100303",
+      "code_objet": "11250",
+      "code_canal_de_transfert": "44001",
+      "code_type_de_financement": "110",
+      "code_modalite_de_cooperation": "C01",
+      "engagements_k_eur": 180.0,
+      "montant_verse_k_eur": 90.0,
+      "engagements_k_usd": 194.636678200692,
+      "montant_verse_k_usd": 97.318339100346
+    },
+    {
+      "code_agence": "3",
+      "agence": "Agence française de développement",
+      "num_identification_snpc": "2019240200",
+      "numero_de_projet": "CAL100402",
+      "code_objet": "23110",
+      "code_canal_de_transfert": "11004",
+      "code_type_de_financement": "110",
+      "code_modalite_de_cooperation": "C01",
+      "engagements_k_eur": null,
+      "montant_verse_k_eur": 200.30487,
+      "engagements_k_usd": null,
+      "montant_verse_k_usd": 216.592636245675
+    },
+    {
+      "code_agence": "3",
+      "agence": "Agence française de développement",
+      "num_identification_snpc": "2019243700",
+      "numero_de_projet": "CAL100302",
+      "code_objet": "16020",
+      "code_canal_de_transfert": "11004",
+      "code_type_de_financement": "110",
+      "code_modalite_de_cooperation": "C01",
+      "engagements_k_eur": null,
+      "montant_verse_k_eur": null,
+      "engagements_k_usd": null,
+      "montant_verse_k_usd": null
+    },
+    {
+      "code_agence": "3",
+      "agence": "Agence française de développement",
+      "num_identification_snpc": "2021204100",
+      "numero_de_projet": "CAL100401",
+      "code_objet": "23110",
+      "code_canal_de_transfert": "12001",
+      "code_type_de_financement": "421",
+      "code_modalite_de_cooperation": "C01",
+      "engagements_k_eur": null,
+      "montant_verse_k_eur": null,
+      "engagements_k_usd": null,
+      "montant_verse_k_usd": null
+    },
+    {
+      "code_agence": "3",
+      "agence": "Agence française de développement",
+      "num_identification_snpc": "2021209300",
+      "numero_de_projet": "CAL100301",
+      "code_objet": "16020",
+      "code_canal_de_transfert": "12001",
+      "code_type_de_financement": "421",
+      "code_modalite_de_cooperation": "C01",
+      "engagements_k_eur": null,
+      "montant_verse_k_eur": 25000.0,
+      "engagements_k_usd": null,
+      "montant_verse_k_usd": 27032.8719723183
+    }
+  ]
+}
