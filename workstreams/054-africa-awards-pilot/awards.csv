@@ -1,0 +1,116 @@
+project_id,borrower_country_code,project_sector,wb_contract_number,borrower_ref,procurement_category,procurement_method,contract_signing_date,source_member_count,award_amount_usd,nonpositive
+P120014,KE,energy,1611779,KE-MOE-55044-GO-DIR,Goods,Direct Selection,2020-03-31,1,354095,0
+P120014,KE,energy,1652826,KE-MOE-123695-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2021-02-12,1,312351.64,0
+P120014,KE,energy,1659071,KE-KPLC-204027-CS-CDS,Consultant Services,Direct Selection,2021-06-10,4,2757048.92,0
+P120014,KE,energy,1659949,KE-KPLC-159184-CW-DIR,Works,Direct Selection,2020-06-04,1,11995051.36,0
+P120014,KE,energy,1719327,KE-KPLC-275120-GO-RFB,Goods,Request for Bids,2022-07-21,1,952023.96,0
+P120014,KE,energy,1719799,KE-KPLC-275598-GO-RFB,Goods,Request for Bids,2023-02-07,1,1712493.16,0
+P120014,KE,energy,1722590,KE-REA-48167-CW-RFB,Works,Request for Bids,2020-09-30,1,7000031.27,0
+P120014,KE,energy,1725714,KE-KPLC-283584-GO-RFB,Goods,Request for Bids,2022-12-29,1,5789050,0
+P120014,KE,energy,1730989,KE-KPLC-189577-NC-DIR,Non-consulting Services,Direct Selection,2021-06-09,1,2088935.31,0
+P145559,KE,water,1607183,KE-MOWI-72155-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2020-02-12,3,727103.85,0
+P145559,KE,water,1607184,KE-MOWI-121953-CS-CQS,Consultant Services,Consultant Qualification  Selection,2020-02-13,1,296474.85,0
+P145559,KE,water,1630817,KE-MOWI-89368-CS-CQS,Consultant Services,Consultant Qualification  Selection,2020-08-05,1,276348.09,0
+P145559,KE,water,1705872,MOWSI/KWSCRP-2/004/2020-2021,Consultant Services,Quality And Cost-Based Selection,2022-04-06,1,634809.45,0
+P145559,KE,water,1706211,KE-MOWI-261284-CS-INDV,Consultant Services,Individual Consultant Selection,2022-06-21,1,336000,0
+P145559,KE,water,1707607,KE-MOWI-232682-CS-CDS,Consultant Services,Direct Selection,2022-02-09,1,208315.78,0
+P145559,KE,water,1719774,KE-MOWI-8078-CS-CQS,Consultant Services,Consultant Qualification  Selection,2023-02-07,1,242200,0
+P145559,KE,water,1722930,KE-MOWI-215083-CS-CQS,Consultant Services,Consultant Qualification  Selection,2023-03-20,1,229998.47,0
+P145559,KE,water,1726003,KE-MOWI-246184-CS-CDS,Consultant Services,Direct Selection,2021-12-16,1,64424.78,0
+P145559,KE,water,1726196,KE-MOWI-202093-CS-CQS,Consultant Services,Consultant Qualification  Selection,2022-02-07,1,225926.97,0
+P145559,KE,water,1729865,KE-MOWI-161791-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2021-01-21,1,1088889.19,0
+P145559,KE,water,1851052,KE-MOWI-217741-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2023-12-07,1,213563.74,0
+P156186,SN,transport,1603977,SN-AGEROUTE-58903-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2020-03-19,2,1009233.34,0
+P156186,SN,transport,1617328,SN-CETUD-176075-NC-RFQ,Non-consulting Services,Request for Quotations,2020-06-17,1,59925.43,0
+P156186,SN,transport,1618019,SN-CETUD-163751-GO-RFQ,Goods,Request for Quotations,2020-05-18,1,8797.09,0
+P156186,SN,transport,1618689,SN-CETUD-61520-NC-RFQ LOT 1,Non-consulting Services,Request for Quotations,2020-07-27,1,26617.37,0
+P156186,SN,transport,1618703,SN-CETUD-61520-NC-RFQ LOT 2,Non-consulting Services,Request for Quotations,2020-04-27,1,3535.84,0
+P156186,SN,transport,1623641,SN-CETUD-95278-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2020-05-20,1,1175634.52,0
+P156186,SN,transport,1626505,SN-CETUD-102137-NC-RFQ LOT2 ,Non-consulting Services,Request for Bids,2020-07-21,1,488.51,0
+P156186,SN,transport,1626529,SN-CETUD-102137-NC-RFQ LOT3,Non-consulting Services,Request for Bids,2020-07-21,1,4703.57,0
+P156186,SN,transport,1626532,SN-CETUD-102137-NC-RFQ LOT 1,Non-consulting Services,Request for Bids,2020-07-21,1,24743.95,0
+P156186,SN,transport,1629102,SN-CETUD-102666-CS-CQS,Consultant Services,Consultant Qualification  Selection,2020-07-22,1,273611.25,0
+P156186,SN,transport,1629878,SN-CETUD-166819-GO-RFQ,Goods,Request for Quotations,2020-10-19,1,13846.11,0
+P156186,SN,transport,1632175,SN-CETUD-185865-GO-RFQ,Goods,Request for Quotations,2020-10-21,1,79049.08,0
+P156186,SN,transport,1632199,SN-CETUD-133306-GO-RFQ,Goods,Request for Quotations,2020-11-10,1,60885.61,0
+P156186,SN,transport,1633770,SN-CETUD-101488-GO-RFB,Goods,Request for Bids,2020-12-01,1,374939.38,0
+P156186,SN,transport,1636145,SN-CETUD-165266-GO-RFB,Goods,Request for Bids,2020-11-30,1,88559.95,0
+P156186,SN,transport,1637481,SN-CETUD-55689-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2020-12-03,1,8675642.26,0
+P156186,SN,transport,1641815,SN-CETUD-172040-GO-RFQ: Lot1 ,Goods,Request for Quotations,2020-12-17,1,19197.08,0
+P156186,SN,transport,1641817,SN-CETUD-172040-GO-RFQ,Goods,Request for Quotations,2020-12-04,1,542.16,0
+P156186,SN,transport,1642449,SN-CETUD-183344-GO-RFQ LOT 1,Goods,Request for Quotations,2020-11-13,1,4241.07,0
+P156186,SN,transport,1642452,SN-CETUD-183344-GO-RFQ LOT 2,Goods,Request for Quotations,2021-03-09,1,2392.8,0
+P156186,SN,transport,1642453,SN-CETUD-183344-GO-RFQ LOT 4,Goods,Request for Quotations,2021-03-09,1,2460.87,0
+P156186,SN,transport,1642454,SN-CETUD-183344-GO-RFQ LOT 3,Goods,Request for Quotations,2021-02-16,1,1662.39,0
+P156186,SN,transport,1643895,SN-CETUD-183050-CS-INDV,Consultant Services,Individual Consultant Selection,2021-01-15,1,33277.5,0
+P156186,SN,transport,1648075,SN-CETUD-203257-CS-INDV,Consultant Services,Individual Consultant Selection,2021-02-11,1,36366.13,0
+P156186,SN,transport,1648097,SN-CETUD-203258-CS-INDV,Consultant Services,Individual Consultant Selection,2021-02-11,1,36366.13,0
+P156186,SN,transport,1648101,SN-CETUD-203260-CS-INDV,Consultant Services,Individual Consultant Selection,2021-02-11,1,32566.68,0
+P156186,SN,transport,1650834,SN-CETUD-133282-GO-RFB LOT 1,Goods,Request for Bids,2021-02-18,1,176448.74,0
+P156186,SN,transport,1650837,SN-CETUD-133282-GO-RFB LOT 2,Goods,Request for Bids,2021-02-18,1,26088.45,0
+P156186,SN,transport,1662857,SN-CETUD-133278-GO-RFB LOT 1,Goods,Request for Bids,2021-04-16,1,119125.6,0
+P156186,SN,transport,1662862,SN-CETUD-133278-GO-RFB,Goods,Request for Bids,2021-04-16,1,52573.1,0
+P156186,SN,transport,1666035,SN-CETUD-234078-NC-RFQ   LOT 1.,Non-consulting Services,Request for Quotations,2021-07-30,1,1409.08,0
+P156186,SN,transport,1666036,SN-CETUD-234077-NC-RFQ,Non-consulting Services,Request for Quotations,2021-07-30,1,36017.56,0
+P156186,SN,transport,1666041,SN-CETUD-234077-NC-RFQ LOT 1,Non-consulting Services,Request for Quotations,2021-07-30,1,21500.14,0
+P156186,SN,transport,1666047,SN-CETUD-234078-NC-RFQ  LOT 2,Non-consulting Services,Request for Quotations,2021-07-30,1,2113.62,0
+P156186,SN,transport,1670738,SN-CETUD-180279-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2021-09-06,1,422077.02,0
+P156186,SN,transport,1673516,SN-CETUD-183337-NC-RFQ,Non-consulting Services,Request for Quotations,2021-07-16,1,4838.9,0
+P156186,SN,transport,1673518,SN-CETUD-212413-GO-RFB: Lot 2 ,Goods,Request for Bids,2021-06-02,1,16519,0
+P156186,SN,transport,1673519,SN-CETUD-212413-GO-RFB: lot 1,Goods,Request for Bids,2021-06-02,1,83823.31,0
+P156186,SN,transport,1673566,SN-CETUD-183058-GO-RFB: lot 1.,Goods,Request for Bids,2021-04-23,1,86335.97,0
+P156186,SN,transport,1673568,SN-CETUD-183058-GO-RFB: lot 2,Goods,Request for Bids,2021-04-23,1,4296.04,0
+P156186,SN,transport,1673569,SN-CETUD-183058-GO-RFB:  Lot 3,Goods,Request for Bids,2021-04-23,1,5707.31,0
+P156186,SN,transport,1676900,SN-CETUD-183341-NC-RFQ,Non-consulting Services,Request for Quotations,2021-05-05,1,0.16,0
+P156186,SN,transport,1679535,SN-CETUD-192633-GO-RFQ,Goods,Request for Quotations,2021-10-22,1,154827.84,0
+P156186,SN,transport,1679661,SN-CETUD-71038-GO-RFQ,Goods,Request for Quotations,2021-11-18,1,103002.11,0
+P156186,SN,transport,1682408,SN-CETUD-55674-CS-INDV,Consultant Services,Individual Consultant Selection,2021-12-15,1,31083.66,0
+P156186,SN,transport,1683750,SN-CETUD-209767-GO-RFQ,Goods,Request for Quotations,2022-01-07,1,39099.6,0
+P156186,SN,transport,1685943,SN-CETUD-183338-NC-RFQ,Non-consulting Services,Request for Quotations,2021-07-16,1,4657.15,0
+P156186,SN,transport,1688981,SN-CETUD-241310-GO-RFQ,Goods,Request for Quotations,2021-12-20,1,10798.83,0
+P156186,SN,transport,1688988,SN-CETUD-183339-CS-INDV,Consultant Services,Individual Consultant Selection,2021-08-05,1,8517.35,0
+P156186,SN,transport,1689017,SN-CETUD-230096-CS-INDV,Consultant Services,Individual Consultant Selection,2022-03-28,1,54303.22,0
+P156186,SN,transport,1689591,SN-CETUD-212414-CS-INDV,Consultant Services,Individual Consultant Selection,2021-03-12,1,13630.16,0
+P156186,SN,transport,1689616,SN-CETUD-194745-CS-CDS,Consultant Services,Direct Selection,2021-08-09,1,44298.02,0
+P156186,SN,transport,1691629,SN-CETUD-198830-NC-DIR,Non-consulting Services,Direct Selection,2022-03-21,1,166032965.07,0
+P156186,SN,transport,1699199,SN-CETUD-282516-GO-RF Lot 01Q,Goods,Request for Quotations,2022-05-09,1,8261.89,0
+P156186,SN,transport,1699200,SN-CETUD-282516-GO-RF Lot 03Q,Goods,Request for Quotations,2022-05-09,1,1984.52,0
+P156186,SN,transport,1699204,SN-CETUD-282516-GO-RF lot 2Q,Goods,Request for Quotations,2022-05-09,1,1295.65,0
+P156186,SN,transport,1699266,SN-CETUD-282430-NC-RFQ,Non-consulting Services,Request for Quotations,2022-05-12,1,13765.75,0
+P156186,SN,transport,1702355,SN-CETUD-233275-CS-CQS,Non-consulting Services,Request for Quotations,2022-07-18,1,24778.08,0
+P156186,SN,transport,1702516,SN-CETUD-181976-NC-1DIR,Non-consulting Services,Direct Selection,2020-07-29,1,14783.6,0
+P156186,SN,transport,1702527,SN-CETUD-181976-NC-DIR 2,Non-consulting Services,Direct Selection,2020-07-29,1,11231.57,0
+P156186,SN,transport,1702535,SN-CETUD-183348-NC-DIR Lot 2,Non-consulting Services,Direct Selection,2021-08-02,1,426.46,0
+P156186,SN,transport,1702542,SN-CETUD-183348-NC-DIR,Non-consulting Services,Direct Selection,2021-08-02,1,4106.15,0
+P156186,SN,transport,1702661,SN-CETUD-181970-NC-DIR,Non-consulting Services,Direct Selection,2020-08-03,1,46073.41,0
+P156186,SN,transport,1707288,SN-CETUD-61514-CS-INDV,Consultant Services,Individual Consultant Selection,2020-01-06,1,3823.57,0
+P156186,SN,transport,1708764,SN-CETUD-288028-GO-RFQ,Goods,Request for Quotations,2022-09-06,1,28217.84,0
+P156186,SN,transport,1714644,SN-CETUD-166816-CS-INDV,Consultant Services,Individual Consultant Selection,2022-09-22,1,49152.45,0
+P156186,SN,transport,1714695,SN-CETUD-271140-GO-RFQ,Goods,Request for Quotations,2022-09-12,1,36745.61,0
+P156186,SN,transport,1715308,SN-CETUD-299377-GO-RFQ / Lot 1,Goods,Request for Quotations,2022-08-11,1,70707.75,0
+P156186,SN,transport,1715315,SN-CETUD-299377-GO-RFQ / Lot 2,Goods,Request for Quotations,2022-08-08,1,17027.66,0
+P156186,SN,transport,1715356,SN-CETUD-181966-GO-DIR,Goods,Direct Selection,2020-07-24,1,22663.89,0
+P156186,SN,transport,1725429,SN-CETUD-323542-NC-RFQ,Goods,Request for Quotations,2023-04-03,1,95783.44,0
+P156186,SN,transport,1726624,SN-CETUD-270705-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2023-01-23,1,429352.75,0
+P156186,SN,transport,1726625,SN-CETUD-316844-NC-RFQ,Non-consulting Services,Request for Quotations,2023-02-16,1,7308.11,0
+P156186,SN,transport,1726633,SN-CETUD-270711-NC-RFQ,Non-consulting Services,Request for Quotations,2022-06-02,1,2869.85,0
+P156186,SN,transport,1742764,SN-CETUD-356327-GO-RFQ,Goods,Request for Quotations,2023-08-22,1,26692.1,0
+P156186,SN,transport,1742765,SN-CETUD-356327-GO-RFQ,Goods,Request for Quotations,2023-08-07,1,3447.47,0
+P156186,SN,transport,1742768,SN-CETUD-287506-CS-CQS,Consultant Services,Individual Consultant Selection,2022-09-20,1,46008.92,0
+P156186,SN,transport,1742868,SN-CETUD-368165-NC-RFQ,Non-consulting Services,Request for Quotations,2023-08-21,1,22298.28,0
+P156186,SN,transport,1743081,SN-CETUD-347674-CS-CDS,Consultant Services,Direct Selection,2023-05-04,1,50587.16,0
+P156186,SN,transport,1743082,SN-CETUD-341747-CS-CDS,Consultant Services,Direct Selection,2023-05-04,1,50587.16,0
+P156186,SN,transport,1744827,SN-CETUD-355567-NC-RFB,Non-consulting Services,Request for Bids,2023-08-07,1,7890.88,0
+P156186,SN,transport,1744828,SN-CETUD-355567-NC-RFB,Non-consulting Services,Request for Bids,2023-08-07,1,29701.81,0
+P156186,SN,transport,1744830,SN-CETUD-364551-NC-RFQ,Non-consulting Services,Request for Quotations,2023-08-01,1,58795.05,0
+P156186,SN,transport,1744831,SN-CETUD-364557-NC-RFQ,Non-consulting Services,Request for Quotations,2023-08-01,1,44205.9,0
+P156186,SN,transport,1744832,SN-CETUD-295404-CS-INDV,Consultant Services,Individual Consultant Selection,2023-08-21,1,50942.87,0
+P156186,SN,transport,1745831,SN-CETUD-340374-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2023-09-05,1,400934.48,0
+P156186,SN,transport,1745832,SN-CETUD-270706-CS-QCBS,Consultant Services,Quality And Cost-Based Selection,2023-09-15,1,161226.42,0
+P156186,SN,transport,1747033,SN-CETUD-183346-NC-RFQ,Non-consulting Services,Request for Quotations,2023-08-21,1,9410.97,0
+P156186,SN,transport,1747048,SN-CETUD-332064-GO-RFQ,Goods,Request for Quotations,2023-06-16,1,15652.71,0
+P156186,SN,transport,1747224,SN-CETUD-233271-GO-RFB,Goods,Request for Bids,2023-02-20,1,77271.77,0
+P156186,SN,transport,1747227,SN-CETUD-347841-GO-RFQ,Goods,Request for Quotations,2023-08-07,1,33675.27,0
+P156186,SN,transport,1750360,SN-CETUD-342989-GO-RFB,Goods,Request for Bids,2023-10-20,1,330546.18,0
+P156186,SN,transport,1756502,SN-CETUD-332063-CS-INDV,Consultant Services,Individual Consultant Selection,2023-11-24,1,99829.71,0
+P156186,SN,transport,1762097,SN-CETUD-367324-CS-INDV,Consultant Services,Individual Consultant Selection,2023-12-11,1,17621.2,0
