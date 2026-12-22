@@ -1,0 +1,291 @@
+{
+  "accessed_utc": "2026-12-22T01:42:40.463920+00:00",
+  "cases": {
+    "FR-3-CAL1003": {
+      "EU_award_rows": 0,
+      "concours_total": 3,
+      "dated_type3_with_amount": 8,
+      "legacy_rows": 3,
+      "portal_transactions_total": 11,
+      "portal_types": {
+        "2": 3,
+        "3": 8
+      },
+      "sampled_concours": [
+        "FR-3-CAL100301",
+        "FR-3-CAL100302",
+        "FR-3-CAL100303"
+      ],
+      "transactions_read": 11,
+      "tx_keys_in_concours": 11,
+      "type3_dates_read_range": [
+        "2022-12-31",
+        "2026-11-30"
+      ],
+      "xml_project": {
+        "children": [
+          "FR-3-CAL100301",
+          "FR-3-CAL100302",
+          "FR-3-CAL100303"
+        ],
+        "currency": "EUR",
+        "hierarchy": "1",
+        "id": "FR-3-CAL1003",
+        "transaction_types": {}
+      },
+      "xml_sampled_concours": [
+        {
+          "children": [],
+          "currency": "EUR",
+          "hierarchy": "2",
+          "id": "FR-3-CAL100301",
+          "transaction_types": {
+            "2": 1,
+            "3": 2
+          }
+        },
+        {
+          "children": [],
+          "currency": "EUR",
+          "hierarchy": "2",
+          "id": "FR-3-CAL100302",
+          "transaction_types": {
+            "2": 1,
+            "3": 4
+          }
+        },
+        {
+          "children": [],
+          "currency": "EUR",
+          "hierarchy": "2",
+          "id": "FR-3-CAL100303",
+          "transaction_types": {
+            "2": 1,
+            "3": 2
+          }
+        }
+      ]
+    },
+    "FR-3-CAL1004": {
+      "EU_award_rows": 0,
+      "concours_total": 2,
+      "dated_type3_with_amount": 4,
+      "legacy_rows": 2,
+      "portal_transactions_total": 6,
+      "portal_types": {
+        "2": 2,
+        "3": 4
+      },
+      "sampled_concours": [
+        "FR-3-CAL100401",
+        "FR-3-CAL100402"
+      ],
+      "transactions_read": 6,
+      "tx_keys_in_concours": 6,
+      "type3_dates_read_range": [
+        "2022-12-31",
+        "2024-12-31"
+      ],
+      "xml_project": {
+        "children": [
+          "FR-3-CAL100401",
+          "FR-3-CAL100402"
+        ],
+        "currency": "EUR",
+        "hierarchy": "1",
+        "id": "FR-3-CAL1004",
+        "transaction_types": {}
+      },
+      "xml_sampled_concours": [
+        {
+          "children": [],
+          "currency": "EUR",
+          "hierarchy": "2",
+          "id": "FR-3-CAL100401",
+          "transaction_types": {
+            "2": 1,
+            "3": 1
+          }
+        },
+        {
+          "children": [],
+          "currency": "EUR",
+          "hierarchy": "2",
+          "id": "FR-3-CAL100402",
+          "transaction_types": {
+            "2": 1,
+            "3": 3
+          }
+        }
+      ]
+    }
+  },
+  "datagouv": {
+    "id": "6673a9420e017ea8825eff7b",
+    "licence": "notspecified",
+    "modified": "2026-12-21T00:02:31+00:00"
+  },
+  "registry": {
+    "activities_read": 18,
+    "actual_mode": "registry-linked publisher file",
+    "licence": "other-open",
+    "resource": "https://www.data.gouv.fr/api/1/datasets/r/15ca3f42-02f9-40dc-b8be-3d2ac50bf99d"
+  },
+  "reverse_control": {
+    "has_amount": true,
+    "has_signature": true,
+    "legacy_exact": 0,
+    "live_exact": 0,
+    "native_project_code": "CAL1032"
+  },
+  "sorted_project_prefix": {
+    "country_codes_frequency": {
+      "AL": 6,
+      "AM": 14,
+      "AO": 5,
+      "AR": 7,
+      "AZ": 2,
+      "BA": 1,
+      "BD": 15
+    },
+    "distinct_project_ids": 50,
+    "field_presence": {
+      "date": 50,
+      "date_dachevement": 50,
+      "iati_identifier": 50,
+      "min_concours_annee_signature": 50,
+      "min_transaction_value_value_date": 50,
+      "recipient_country_code": 50,
+      "sum_transaction_value_text": 50
+    },
+    "first_ids": [
+      "FR-3-CAL1003",
+      "FR-3-CAL1004"
+    ],
+    "n": 50
+  },
+  "source_metas": {
+    "donnees-aide-au-developpement-afd": {
+      "data_processed": "2024-05-27T09:33:04+00:00",
+      "license": null,
+      "license_url": null,
+      "modified": "2024-05-27T09:33:04+00:00",
+      "records_count": 2080,
+      "title": "Données de l'aide au développement de l'AFD"
+    },
+    "les-concours-de-l-afd": {
+      "data_processed": "2026-12-20T23:03:43+00:00",
+      "license": null,
+      "license_url": null,
+      "modified": "2023-11-20T16:59:51+00:00",
+      "records_count": 3409,
+      "title": "Les concours de l'AFD"
+    },
+    "les-projets-de-l-afd": {
+      "data_processed": "2026-12-22T00:03:09+00:00",
+      "license": null,
+      "license_url": null,
+      "modified": "2026-12-22T00:03:09+00:00",
+      "records_count": 2403,
+      "title": "Les projets de l'AFD"
+    },
+    "les-transactions-de-l-afd": {
+      "data_processed": "2026-12-16T23:03:33+00:00",
+      "license": null,
+      "license_url": null,
+      "modified": "2023-11-21T09:02:16+00:00",
+      "records_count": 10120,
+      "title": "Les Transactions de l'AFD"
+    },
+    "liste-des-marches-finances-par-lafd-avec-la-participation-financiere-de-lunion-e": {
+      "data_processed": "2026-07-06T09:24:56+00:00",
+      "license": null,
+      "license_url": null,
+      "modified": "2026-07-06T09:24:56+00:00",
+      "records_count": 1189,
+      "title": "Liste des marchés financés par l’AFD avec la participation financière de l’Union Européenne"
+    }
+  },
+  "sources": {
+    "https://iatiregistry.org/api/3/action/package_show?id=afd-al": {
+      "bytes": 1621,
+      "final_origin": "iatiregistry.org",
+      "sha256": "c12c924aa3b00572bb04a17cea8bcb2e1d1dda25b0ba963895f28bd7b6ce815b"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/donnees-aide-au-developpement-afd/records?where=id_projet%3D%27CAL1003%27&select=id_projet&limit=1": {
+      "bytes": 57,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "abdc5b3a2a011d7bc0dbe9426284d83091340d560a628b1f4dd931bc9cbba2b5"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/donnees-aide-au-developpement-afd/records?where=id_projet%3D%27CAL1004%27&select=id_projet&limit=1": {
+      "bytes": 57,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "3e7d596471e336004d96307efe09ac4c744bcad0cef5f23b5e8a18093667f909"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/donnees-aide-au-developpement-afd/records?where=id_projet%3D%27CAL1032%27&select=id_projet&limit=1": {
+      "bytes": 33,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "b40a5ce424590aa2d85084c9a423d90252d3ba8a22202193a62874533698a3a3"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-concours-de-l-afd/records?where=iati_identifier%3D%27FR-3-CAL1003%27&select=iati_identifier%2Ccode_concours&limit=60": {
+      "bytes": 247,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "eee793d689d7c2b487409472b31b37e6226c162e83068fff06845e1a80ce879d"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-concours-de-l-afd/records?where=iati_identifier%3D%27FR-3-CAL1004%27&select=iati_identifier%2Ccode_concours&limit=60": {
+      "bytes": 175,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "2a931f56f25a11d1b0f0e1b82afc0ef4962d4f0f422afb3deae346c9b47fbe65"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?select=iati_identifier%2Crecipient_country_code%2Cmin_concours_annee_signature%2Cdate%2Cdate_dachevement%2Csum_transaction_value_text%2Cmin_transaction_value_value_date&order_by=iati_identifier&limit=50": {
+      "bytes": 13007,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "4580b7fcc547afc8adb0b49dbcfc6ad8fde241fb0e4d9d3b092158955da953de"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CAL1032%27&select=iati_identifier&limit=1": {
+      "bytes": 33,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "b40a5ce424590aa2d85084c9a423d90252d3ba8a22202193a62874533698a3a3"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-transactions-de-l-afd/records?where=id_projet%3D%27FR-3-CAL1003%27&select=id_projet%2Ciati_identifier%2Ctransaction_transaction_type_code%2Ctransaction_transaction_date_iso_date%2Ctransaction_value_text&limit=60": {
+      "bytes": 2227,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "280d1b6ed37b5dd48258a56538373b57c040c0e7cfeb5004eb5cc88ed348558e"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-transactions-de-l-afd/records?where=id_projet%3D%27FR-3-CAL1004%27&select=id_projet%2Ciati_identifier%2Ctransaction_transaction_type_code%2Ctransaction_transaction_date_iso_date%2Ctransaction_value_text&limit=60": {
+      "bytes": 1233,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "08d21bc8225c25f0077e973d0fdb233e364a2530e0bd3d1f0bc3d7010f3950bf"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/liste-des-marches-finances-par-lafd-avec-la-participation-financiere-de-lunion-e/records?where=id_projet%3D%27CAL1003%27&select=id_projet%2Cdate_signature_du_contrat%2Cmontant_en_keur&limit=3": {
+      "bytes": 33,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "b40a5ce424590aa2d85084c9a423d90252d3ba8a22202193a62874533698a3a3"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/liste-des-marches-finances-par-lafd-avec-la-participation-financiere-de-lunion-e/records?where=id_projet%3D%27CAL1004%27&select=id_projet%2Cdate_signature_du_contrat%2Cmontant_en_keur&limit=3": {
+      "bytes": 33,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "b40a5ce424590aa2d85084c9a423d90252d3ba8a22202193a62874533698a3a3"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/liste-des-marches-finances-par-lafd-avec-la-participation-financiere-de-lunion-e/records?where=id_projet+is+not+null&select=id_projet%2Cdate_signature_du_contrat%2Cmontant_en_keur&order_by=id_projet%2Cmontant_en_keur&limit=1": {
+      "bytes": 138,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "ea3ef9e67ebe8109ce493b5b38036ba7b91047888da99551a96fcd652dab2f41"
+    },
+    "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets?limit=60": {
+      "bytes": 125755,
+      "final_origin": "opendata.afd.fr",
+      "sha256": "28efe2efcc1c7be457d389ae2b1589e621ff0663dbb5f29cc6d0a233247cf7ce"
+    },
+    "https://www.data.gouv.fr/api/1/datasets/les-projets-de-lafd/": {
+      "bytes": 9687,
+      "final_origin": "www.data.gouv.fr",
+      "sha256": "1432b9a845ceca482fd0193125360818c38f3e743a5a0cbf73655d8a14d30883"
+    },
+    "https://www.data.gouv.fr/api/1/datasets/r/15ca3f42-02f9-40dc-b8be-3d2ac50bf99d": {
+      "bytes": 118185,
+      "final_origin": "static.data.gouv.fr",
+      "sha256": "623173ffe51fcc7d34cf3e343c5138775f5271f15f8fe9c5c6bd08763e5f8532"
+    }
+  }
+}
