@@ -1,0 +1,14 @@
+source	url	access_date_utc	original_bytes	sha256_original_bytes	status
+S1	https://documents.worldbank.org/curated/en/099850205052336497/pdf/SECBOS017ea41c0f30a4890d6438444ab70.pdf	2026-12-22	867057	1be56928489410ed5e70fa89420b462d325f77ee8555c1b1464988fd30ef26f3	captured original privately
+S2	https://cetud.sn/signature-ce-lundi-21-mars-du-contrat-de-concession-pour-l-acquisition-de-materiels-roulants-l-exploitation-et-la-maintenance-du-brt-de-dakar/	2026-12-22	370694	61bbd8d8db54a28d012162d6a3d104f46307a88223ef109af8e15ebee673f813	captured original privately
+S3	https://www.proparco.fr/fr/carte-des-projets/dakar-mobilite	2026-12-22	65407	8d2e5a152663dfb301af3a7ed6b62ee8fb03411f121b3c41ebb432bbc9f6a426	captured original privately
+S4	https://www.acciona.com/updates/news/acciona-develop-fourth-wastewater-treatment-plant-ecuador	2026-12-22	45289	4fa0143635aea2835d508777ac80ce3f0387a4173fa19857e0c3834786c8db71	captured original privately
+S5	https://mediacdn.acciona.com/media/kndnueom/cuentas-anuales-consolidadas-2020.pdf	2026-12-22	10849298	fa8dccbcad5dd92ae00ae9878767cfeb5ef5e4057409a7d3110b950a7c0f272c	captured original privately
+S6	https://www.acciona.com/content/dam/accionacom/media/ijidouid/2021-consolidated-annual-accounts-acciona.pdf	2026-12-22	13178753	4c60b4da1bc4e9390c7a4e73515c82dffc49ca0c707d8bc0cb58ac5df42bc8ed	captured original privately
+S7	https://www.nemelkenya.co.ke/	2026-12-22			direct challenge HTML; source available in indexed text only
+S8	https://www.nemelkenya.co.ke/ISO-Certificate.pdf	2026-12-22			direct challenge HTML; source available in indexed text only
+S9	https://www.gob.pe/institucion/pvd/normas-legales/3894149-00060-2021-mtc-21	2026-12-22	29643	8ab9cbae3f8665fe3a0ee9ad55373788bfba6fa38a68f2cffe3c9358eecd68bf	captured original privately
+S10	https://prefecturadeesmeraldas.gob.ec/docs/literal_f1_agosto_2021_anexo2.pdf	2026-12-22	68719108	c4638cec6d0c0ed53b4430fd5894106070aa3a6bdc3408bf7d1b12942ea13a15	captured original privately
+S11	https://ipesahydro.com.pe/quienes-somos/	2026-12-22			direct challenge HTML; source available in indexed text only
+S12	https://ww1.sunat.gob.pe/descarga/AgentRet/AgenRet198.html	2026-12-22	8332	3510b853280300d7803d20360c58cfa3ffcc37f2ebdbd3c0a1bbc67e85aafc00	captured original privately
+S13	https://repositorio.puce.edu.ec/server/api/core/bitstreams/27fac8b8-2ecc-4d14-8d4f-699a39558266/content	2026-12-22			timed out; indexed supplementary academic evidence only

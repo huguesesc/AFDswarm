@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-22",
+  "receipts": {
+    "schema": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd",
+      "http": 200,
+      "bytes": 7658,
+      "sha256": "e1e3a986d8c9dcfaa0227bc207c2790031fe5760de752b1a8c81e767de9d9f42"
+    },
+    "JOAO": {
+      "url": "https://www.afd.fr/pt-pt/actualites/communique-de-presse/paraiba-mobilidade-urbana-joao-pessoa",
+      "http": 200,
+      "bytes": 67959,
+      "sha256": "776e173d35136e264642b9c1d187203ae92eb62facef0c8ac0d901ec4d7b671e"
+    },
+    "EMAPAG": {
+      "url": "https://www.afd.fr/es/guayaquil-ciudad-sostenible",
+      "http": 200,
+      "bytes": 68179,
+      "sha256": "6fb7947d8f2f47ce087fa9ad5d7cebd48a4d43fc2f52c8be1062a81b954a320d"
+    },
+    "FDN": {
+      "url": "https://www.afd.fr/fr/actualites/communique-de-presse/sommet-finance-en-commun-2023-afd-et-fdn-convention-bus-electriques",
+      "http": 200,
+      "bytes": 72900,
+      "sha256": "71ba37a6e58b48a008bf8834f0af4a4a0bdf6b642f20ac5951fc189e50ca3360"
+    },
+    "LIMA": {
+      "url": "https://www.afd.fr/sites/default/files/pdfs/developing-efficient-and-sustainable-public-transport-lima-3156-en.pdf",
+      "http": 200,
+      "bytes": 44854,
+      "sha256": "5ee75d709ef1945d23285abbb9f16507c888956c9544c239f80d665e997ae436"
+    },
+    "FR-3-CBR1164": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CBR1164%27&select=iati_identifier%2Ctitle_narrative%2Cdescription_narrative%2Crecipient_country_code%2Cdefault_finance_type_code%2Cparticipating_org_narrative%2Cdate&limit=1",
+      "http": 200,
+      "bytes": 778,
+      "sha256": "d2ba8975cab000492c23d261d04f0277a465d332d9c23f8c93950f5801ebd8c2"
+    },
+    "FR-3-CBR1179": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CBR1179%27&select=iati_identifier%2Ctitle_narrative%2Cdescription_narrative%2Crecipient_country_code%2Cdefault_finance_type_code%2Cparticipating_org_narrative%2Cdate&limit=1",
+      "http": 200,
+      "bytes": 766,
+      "sha256": "5218aa5e0cbe56559f17a5f6d5630676bdbdb697a443159b018b2af121534b2b"
+    },
+    "FR-3-CEC1019": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CEC1019%27&select=iati_identifier%2Ctitle_narrative%2Cdescription_narrative%2Crecipient_country_code%2Cdefault_finance_type_code%2Cparticipating_org_narrative%2Cdate&limit=1",
+      "http": 200,
+      "bytes": 731,
+      "sha256": "c967c5c52675daec07092aab2d1f19739c64202064fe498d46cdaeafadd73fd5"
+    },
+    "FR-3-CEC1046": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CEC1046%27&select=iati_identifier%2Ctitle_narrative%2Cdescription_narrative%2Crecipient_country_code%2Cdefault_finance_type_code%2Cparticipating_org_narrative%2Cdate&limit=1",
+      "http": 200,
+      "bytes": 1000,
+      "sha256": "5b0554f78caa45f39a17512ae655baa6052d9adeeeff13c7e9d6a4f43ce77815"
+    },
+    "FR-3-CCO1102": {
+      "url": "https://opendata.afd.fr/api/explore/v2.1/catalog/datasets/les-projets-de-l-afd/records?where=iati_identifier%3D%27FR-3-CCO1102%27&select=iati_identifier%2Ctitle_narrative%2Cdescription_narrative%2Crecipient_country_code%2Cdefault_finance_type_code%2Cparticipating_org_narrative%2Cdate&limit=1",
+      "http": 200,
+      "bytes": 849,
+      "sha256": "c913f7b184314fed00d9364d85da86dbee056219b00308107a67ec510d4a7787"
+    }
+  }
+}
