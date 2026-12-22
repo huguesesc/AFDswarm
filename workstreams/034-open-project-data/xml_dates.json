@@ -1,0 +1,15 @@
+{
+  "count_type3_dates": 12,
+  "dates_histogram": {
+    "2022-12-31": 4,
+    "2023-12-31": 3,
+    "2024-12-31": 3,
+    "2025-12-31": 1,
+    "2026-11-30": 1
+  },
+  "generated_datetime_as_published": "2026-12-14T08:30:59",
+  "month_end_count": 12,
+  "versioned_xml": "https://static.data.gouv.fr/resources/donnees-de-laide-au-developpement-de-lafd-1/15ca3f42-02f9-40dc-b8be-3d2ac50bf99d/20261218-155147/fr-afd-al.xml",
+  "xml_version": "2.03",
+  "year_end_count": 11
+}
